@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>AutFlow Studio — Lead Response &amp; Follow-Up Systems for Home Service Businesses</title>
+<title>AutFlow Studio — Lead Response &amp; Follow-Up Systems for Home-Service Businesses</title>
 <link href="./AutFlow-logo.png" rel="icon" type="image/png"/>
 <link href="./AutFlow-logo.png" rel="shortcut icon" type="image/png"/>
-<meta content="AutFlow Studio builds lead response and follow-up systems for home service businesses, so fewer inquiries slip away before they become booked appointments." name="description"/>
+<meta content="AutFlow Studio builds lead response and follow-up systems for home-service businesses, so new inquiries get answered fast and fewer prospects go quiet before booking." name="description"/>
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&amp;family=Inter:wght@400;500;600;700&amp;family=Space+Grotesk:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
@@ -121,18 +121,16 @@ img, video, svg { max-width: 100%; }
 .project-name { color: rgba(255,255,255,.8); font-size: 8px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .project-status { margin-top: 2px; color: rgba(255,255,255,.4); font-size: 6px; }
 .project-price { color: rgba(255,255,255,.6); font-size: 8px; flex: 0 0 auto; white-space: nowrap; }
-.chart { height: 115px; display: flex; align-items: flex-end; gap: 6px; margin-top: 25px; }
-.bar { flex: 1; min-height: 4px; border-radius: 4px 4px 0 0; background: rgba(255,255,255,.12); }
 
 /* SECTION HEADINGS */
-.section-heading-grid { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: 80px; align-items: end; }
-.section-heading-grid > * { min-width: 0; }
 .eyebrow { display: flex; align-items: center; gap: 8px; margin-bottom: 19px; color: rgba(255,255,255,.45); font-size: 8px; text-transform: uppercase; letter-spacing: .22em; }
 .eyebrow-line { width: 27px; height: 1px; flex: 0 0 27px; background: rgba(255,255,255,.3); }
 h2 { font-family: "Space Grotesk"; font-size: clamp(40px,5vw,60px); line-height: 1; letter-spacing: -.06em; font-weight: 600; overflow-wrap: break-word; }
 h2 .muted { color: rgba(255,255,255,.48); }
 .section-description { max-width: 500px; color: rgba(255,255,255,.6); font-size: 13px; line-height: 1.9; }
 .section-description.centered { max-width: 620px; margin: 24px auto 0; text-align: center; }
+.center-heading { max-width: 800px; margin: auto; text-align: center; min-width: 0; }
+.center-heading .eyebrow { justify-content: center; }
 
 /* FEATURES */
 .feature-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 13px; margin-top: 65px; }
@@ -143,26 +141,13 @@ h2 .muted { color: rgba(255,255,255,.48); }
 .feature-icon { width: 43px; height: 43px; flex: 0 0 43px; display: grid; place-items: center; border: 1px solid rgba(255,255,255,.1); border-radius: 11px; background: rgba(255,255,255,.04); font-size: 15px; }
 .feature-title { margin-top: 28px; font-family: "Space Grotesk"; font-size: 15px; overflow-wrap: break-word; }
 .feature-description { margin-top: 10px; color: rgba(255,255,255,.55); font-size: 10px; line-height: 1.8; }
-.feature-card .check-list { margin-top: 22px; }
-.feature-badge { display: inline-block; margin-top: 14px; padding: 5px 9px; border: 1px solid rgba(255,255,255,.1); border-radius: 999px; background: rgba(255,255,255,.03); color: rgba(255,255,255,.65); font-size: 6.5px; letter-spacing: .14em; text-transform: uppercase; }
-.request-answer { margin-top: 18px; font-family: "Space Grotesk"; font-size: 18px; font-weight: 600; letter-spacing: -.02em; color: #fff; }
 .check-list { display: flex; flex-direction: column; gap: 11px; margin-top: 28px; }
 .check-item { display: flex; align-items: center; gap: 10px; color: rgba(255,255,255,.72); font-size: 10px; min-width: 0; }
 .check { width: 20px; height: 20px; flex: 0 0 20px; display: grid; place-items: center; border-radius: 50%; background: rgba(255,255,255,.07); font-size: 9px; }
-.center-heading { max-width: 800px; margin: auto; text-align: center; min-width: 0; }
-.center-heading .eyebrow { justify-content: center; }
-
-/* FLOW */
-.flow-diagram { display: flex; flex-direction: column; align-items: center; gap: 12px; margin-top: 60px; }
-.flow-node { padding: 16px 30px; border: 1px solid rgba(255,255,255,.1); border-radius: 999px; background: linear-gradient(135deg, rgba(255,255,255,.05), rgba(255,255,255,.015)); font-family: "Space Grotesk"; font-size: 12px; letter-spacing: .03em; color: rgba(255,255,255,.82); text-align: center; max-width: 100%; }
-.flow-arrow { color: rgba(255,255,255,.4); font-size: 14px; line-height: 1; }
-
-/* SPLIT / STEPS */
-.split-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 13px; margin-top: 65px; }
-.split-grid .feature-card { min-height: 0; }
 .steps-grid { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 13px; margin-top: 65px; }
 .steps-grid .feature-card { min-height: 200px; }
 .process-compact .feature-card { min-height:160px; }
+.section-note { max-width: 620px; margin: 28px auto 0; text-align: center; color: rgba(255,255,255,.38); font-size: 10px; line-height: 1.8; }
 
 /* PRICING */
 .pricing-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 16px; margin-top: 65px; }
@@ -173,10 +158,12 @@ h2 .muted { color: rgba(255,255,255,.48); }
 .pricing-name { margin-top: 14px; font-family: "Space Grotesk"; font-size: 21px; letter-spacing: -.03em; }
 .pricing-price { margin-top: 16px; display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
 .pricing-amount { font-family: "Space Grotesk"; font-size: 40px; letter-spacing: -.03em; }
-.pricing-cadence { color: rgba(255,255,255,.3); font-size: 10px; }
-.pricing-sub { margin-top: 6px; color: rgba(255,255,255,.32); font-size: 9px; }
+.pricing-cadence { color: rgba(255,255,255,.45); font-size: 11px; }
+.pricing-plus { font-family: "Space Grotesk"; font-size: 17px; font-weight: 500; letter-spacing: -.01em; color: rgba(255,255,255,.72); white-space: nowrap; }
+.pricing-sub { margin-top: 6px; color: rgba(255,255,255,.4); font-size: 9px; }
 .pricing-desc { margin-top: 18px; color: rgba(255,255,255,.5); font-size: 10px; line-height: 1.8; max-width: 400px; }
 .pricing-card .check-list { margin-top: 24px; margin-bottom: 28px; }
+.pricing-card .check-item { align-items: flex-start; line-height: 1.5; }
 .pricing-card .button { width: 100%; justify-content: center; margin-top: auto; }
 
 /* FINAL CTA */
@@ -201,7 +188,6 @@ footer { border-top: 1px solid rgba(255,255,255,.07); }
 @media(max-width:1100px) {
   .container { width: min(100% - 40px, 1180px); }
   .nav-links { gap: 22px; }
-  .section-heading-grid { gap: 50px; }
   .dashboard-main { padding: 22px; }
   .dashboard-heading { font-size: 20px; }
   .stats { gap: 7px; }
@@ -211,26 +197,18 @@ footer { border-top: 1px solid rgba(255,255,255,.07); }
   .steps-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
   .pricing-grid { grid-template-columns: 1fr; }
 }
-
-/* RESPONSIVE — TABLET / MOBILE NAV */
 @media(max-width:900px) {
   .nav-links, .nav-button { display: none; }
   .mobile-menu-button { display: block; }
   .mobile-menu.active { display: flex; flex-direction: column; gap: 18px; padding: 22px 24px 28px; border-top: 1px solid rgba(255,255,255,.06); background: rgba(5,5,5,.96); max-height: calc(100vh - 78px); overflow-y: auto; }
   .mobile-menu a { color: rgba(255,255,255,.7); font-size: 13px; }
-  .mobile-menu .mobile-cta { padding: 13px; border-radius: 10px; background: #fff; color: #000; text-align: center; font-weight: 700; }
-  .dashboard-body { grid-template-columns: 1fr; }
-  .sidebar { display: none; }
-  .section-heading-grid, .split-grid { grid-template-columns: 1fr; }
-  .section-heading-grid { align-items: start; }
+  .dashboard-body { grid-template-columns: 165px minmax(0,1fr); }
   .feature-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
   .stats { grid-template-columns: repeat(2,minmax(0,1fr)); }
   .dashboard-grid { grid-template-columns: 1fr; }
-  .dashboard-main { padding: 22px; }
+  .dashboard-main { padding: 20px; }
   .hero-orbit { width: 800px; height: 800px; }
 }
-
-/* RESPONSIVE — SMALL TABLETS */
 @media(max-width:760px) {
   .container { width: calc(100% - 32px); }
   .nav-inner { height: 72px; }
@@ -245,15 +223,12 @@ footer { border-top: 1px solid rgba(255,255,255,.07); }
   .dashboard-main { padding: 18px; }
   .dashboard-heading { font-size: 18px; }
   .section-padding { padding: 105px 0; }
-  .section-heading-grid { gap: 35px; }
   h2 { font-size: clamp(38px, 8vw, 52px); }
   .feature-card { padding: 24px; }
   .final-cta { padding: 120px 0; }
   .footer-bottom { gap: 12px; }
   .steps-grid { grid-template-columns: 1fr; }
 }
-
-/* RESPONSIVE — MOBILE */
 @media(max-width:620px) {
   .container { width: calc(100% - 30px); max-width: none; }
   .cursor, .cursor-ring { display: none; }
@@ -266,7 +241,6 @@ footer { border-top: 1px solid rgba(255,255,255,.07); }
   .hero-orbit::before { inset: 55px; }
   .status-pill { padding: 7px 11px; gap: 7px; font-size: 7px; letter-spacing: .12em; }
   .hero-title { margin-top: 24px; font-size: clamp(38px, 12vw, 52px); letter-spacing: -.065em; line-height: .98; }
-  .hero-title .line-inner { max-width: 100%; }
   .hero-description { margin-top: 25px; font-size: 12px; line-height: 1.85; }
   .hero-actions { margin-top: 28px; flex-direction: column; width: 100%; gap: 9px; }
   .button { width: 100%; min-height: 48px; padding: 0 18px; font-size: 10px; }
@@ -278,7 +252,8 @@ footer { border-top: 1px solid rgba(255,255,255,.07); }
   .browser-status { font-size: 7px; gap: 5px; }
   .browser-status i { width: 5px; height: 5px; flex-basis: 5px; }
   .browser-label { display: none; }
-  .dashboard-body { min-height: 0; }
+  .dashboard-body { min-height: 0; grid-template-columns: 1fr; }
+  .sidebar { display: none; }
   .dashboard-main { padding: 14px; }
   .dashboard-header { align-items: flex-start; gap: 10px; }
   .dashboard-eyebrow { font-size: 6px; letter-spacing: .15em; }
@@ -299,9 +274,7 @@ footer { border-top: 1px solid rgba(255,255,255,.07); }
   .project-name { font-size: 7px; }
   .project-status { font-size: 5px; }
   .project-price { font-size: 7px; }
-  .chart { height: 90px; gap: 4px; margin-top: 18px; }
   .section-padding { padding: 85px 0; }
-  .section-heading-grid { gap: 28px; }
   .eyebrow { gap: 6px; margin-bottom: 15px; font-size: 7px; letter-spacing: .16em; }
   .eyebrow-line { width: 22px; flex-basis: 22px; }
   h2 { font-size: clamp(36px, 11vw, 48px); line-height: .98; }
@@ -311,13 +284,14 @@ footer { border-top: 1px solid rgba(255,255,255,.07); }
   .feature-icon { width: 40px; height: 40px; flex-basis: 40px; }
   .feature-title { margin-top: 22px; font-size: 13px; line-height: 1.35; }
   .feature-description { margin-top: 9px; font-size: 9px; line-height: 1.75; }
-  .request-answer { margin-top: 14px; font-size: 15px; }
   .check-list { gap: 10px; margin-top: 23px; }
   .check-item { align-items: flex-start; gap: 8px; font-size: 9px; line-height: 1.5; }
   .check { margin-top: 1px; width: 18px; height: 18px; flex-basis: 18px; font-size: 8px; }
-  .flow-node { padding: 13px 20px; font-size: 10px; }
+  .process-compact .feature-card { min-height:0; }
   .pricing-card { padding: 28px 22px; }
   .pricing-amount { font-size: 32px; }
+  .pricing-plus { font-size: 15px; }
+  .pricing-badge { position: static; align-self: flex-start; margin-bottom: 12px; }
   .final-cta { padding: 95px 0; }
   .final-icon { width: 46px; height: 46px; margin-bottom: 21px; }
   .final-cta p { margin-top: 21px; font-size: 10px; line-height: 1.85; }
@@ -325,10 +299,7 @@ footer { border-top: 1px solid rgba(255,255,255,.07); }
   .footer-inner { min-height: 0; padding: 32px 0; flex-direction: column; align-items: flex-start; gap: 25px; }
   .footer-tagline { font-size: 6px; letter-spacing: .12em; }
   .footer-bottom { flex-direction: column; gap: 8px; padding: 15px 0; font-size: 6px; line-height: 1.6; }
-  .process-compact .feature-card { min-height:0; }
 }
-
-/* RESPONSIVE — VERY SMALL PHONES */
 @media(max-width:380px) {
   .container { width: calc(100% - 24px); }
   .brand-name { font-size: 12px; }
@@ -349,27 +320,7 @@ footer { border-top: 1px solid rgba(255,255,255,.07); }
   .feature-card { padding: 21px; }
   .final-cta { padding: 85px 0; }
 }
-
 @media(prefers-reduced-motion:reduce) { * { animation: none !important; transition: none !important; } }
-
-/* Refinements */
-.dashboard .stats { grid-template-columns: repeat(4,minmax(0,1fr)); }
-.dashboard .stat { min-height: 112px; }
-.dashboard .stat-value { overflow-wrap: anywhere; }
-.flow-diagram .flow-node { max-width: min(620px, 100%); }
-@media (max-width: 900px) {
-  .dashboard-body { grid-template-columns: 165px minmax(0,1fr); }
-  .dashboard-main { padding: 20px; }
-  .dashboard .stats { grid-template-columns: repeat(2,minmax(0,1fr)); }
-}
-@media (max-width: 600px) {
-  .dashboard-body { grid-template-columns: 1fr; }
-  .dashboard .sidebar { display: none; }
-  .dashboard-main { padding: 16px; }
-  .dashboard .dashboard-grid { grid-template-columns: 1fr; }
-  .pricing-card { padding: 28px 22px; }
-  .pricing-badge { position: static; display: inline-block; align-self: flex-start; margin-bottom: 12px; }
-}
 </style>
 </head>
 <body>
@@ -391,139 +342,106 @@ footer { border-top: 1px solid rgba(255,255,255,.07); }
 <div class="brand-subtitle">LEAD RESPONSE SYSTEMS</div>
 </div>
 </a>
-<nav class="nav-links"><a href="#how-it-works">How It Works</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a></nav>
-<a class="nav-button magnetic" href="https://www.instagram.com/autflow.ah/" rel="noopener noreferrer" target="_blank">Get Your Lead System</a>
+<nav class="nav-links"><a href="#problem">Problem</a><a href="#how-we-work">How It Works</a><a href="#solutions">Pricing</a></nav>
+<a class="nav-button magnetic" href="https://www.instagram.com/autflow.ah/" rel="noopener noreferrer" target="_blank">Message Us on Instagram</a>
 <button class="mobile-menu-button" id="mobileMenuButton" aria-label="Toggle menu">☰</button>
 </div>
-<div class="mobile-menu" id="mobileMenu"><a href="#how-it-works">How It Works</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a><a class="mobile-cta" href="https://www.instagram.com/autflow.ah/" rel="noopener noreferrer" target="_blank">Get Your Lead System</a></div>
+<div class="mobile-menu" id="mobileMenu"><a href="#problem">Problem</a><a href="#how-we-work">How It Works</a><a href="#solutions">Pricing</a></div>
 </header>
 
 <section class="hero">
 <div class="hero-orbit"><div class="orbit-dot"></div></div>
 <div class="container">
 <div class="hero-content">
-<div class="status-pill hero-animate"><span class="status-dot"></span>LEAD RESPONSE &amp; FOLLOW-UP FOR HOME SERVICE BUSINESSES</div>
-<h1 class="hero-title"><span class="line"><span class="line-inner">Stop Losing Jobs</span></span><span class="line"><span class="line-inner muted">to Slow Follow-Ups.</span></span></h1>
-<p class="hero-description hero-animate">We help home service businesses respond to new inquiries, follow up consistently, and turn more potential customers into booked appointments.</p>
-<div class="hero-actions hero-animate"><a class="button button-primary magnetic" href="https://www.instagram.com/autflow.ah/" rel="noopener noreferrer" target="_blank">Get Your Lead System <span>↗</span></a><a class="button button-secondary magnetic" href="#how-it-works">See How It Works</a></div>
+<div class="status-pill hero-animate"><span class="status-dot"></span>LEAD RESPONSE &amp; FOLLOW-UP FOR HOME-SERVICE BUSINESSES</div>
+<h1 class="hero-title"><span class="line"><span class="line-inner">Turn Missed Inquiries</span></span><span class="line"><span class="line-inner muted">Into Booked Jobs.</span></span></h1>
+<p class="hero-description hero-animate">We build lead response and follow-up systems for roofing and other home-service companies. Every new inquiry gets a prompt reply, and prospects who haven't booked get consistent follow-up.</p>
+<div class="hero-actions hero-animate"><a class="button button-primary magnetic" href="https://www.instagram.com/autflow.ah/" rel="noopener noreferrer" target="_blank">Message Us on Instagram <span>↗</span></a><a class="button button-secondary magnetic" href="#solutions">See Pricing</a></div>
 </div>
 <div class="dashboard-wrapper">
 <div class="dashboard-glow"></div>
-<div class="dashboard"><div class="browser-bar"><div class="browser-dots"><span></span><span></span><span></span></div><div class="browser-status"><i></i> AUTFlow STUDIO / LEAD PIPELINE · CONCEPT VIEW</div><div class="browser-label">CAPTURE / RESPOND / FOLLOW UP</div></div><div class="dashboard-body"><aside class="sidebar"><div class="sidebar-title">Lead System</div><div class="sidebar-item active"><span class="sidebar-icon"></span>New Inquiries</div><div class="sidebar-item"><span class="sidebar-icon"></span>Initial Response</div><div class="sidebar-item"><span class="sidebar-icon"></span>Follow-Ups</div><div class="sidebar-item"><span class="sidebar-icon"></span>Booking &amp; Reminders</div><div class="sidebar-item"><span class="sidebar-icon"></span>Lead Pipeline</div><div class="sidebar-separator"></div><div class="sidebar-title">Your Team</div><div class="sidebar-item"><span class="sidebar-icon"></span>Lead Status</div><div class="sidebar-item"><span class="sidebar-icon"></span>Handover</div></aside><div class="dashboard-main"><div class="dashboard-header"><div><div class="dashboard-eyebrow">BUILT AROUND YOUR INQUIRY SOURCES</div><div class="dashboard-heading">Every inquiry answered. Every lead tracked.</div></div><div class="dashboard-filter">AUTFlow / Lead System</div></div><div class="stats"><div class="stat"><div class="stat-label">01 / CAPTURE</div><div class="stat-value" style="white-space:normal;font-size:13px;line-height:1.35">Agreed sources</div><div class="stat-change">Website, ads and more</div></div><div class="stat"><div class="stat-label">02 / RESPOND</div><div class="stat-value" style="white-space:normal;font-size:13px;line-height:1.35">Initial reply</div><div class="stat-change">Sent to every new inquiry</div></div><div class="stat"><div class="stat-label">03 / FOLLOW UP</div><div class="stat-value" style="white-space:normal;font-size:13px;line-height:1.35">Organized sequence</div><div class="stat-change">For prospects who haven't booked</div></div><div class="stat"><div class="stat-label">04 / CONVERT</div><div class="stat-value" style="white-space:normal;font-size:13px;line-height:1.35">Toward booking</div><div class="stat-change">Status visible to your team</div></div></div><div class="dashboard-grid"><div class="panel"><div class="panel-title">LEAD JOURNEY</div><div class="panel-subtitle">From first inquiry to booked appointment</div><div class="project-list"><div class="project"><div class="project-number">01</div><div class="project-info"><div class="project-name">New inquiry arrives</div><div class="project-status">CAPTURED</div></div></div><div class="project"><div class="project-number">02</div><div class="project-info"><div class="project-name">Initial response sent</div><div class="project-status">RESPONDED</div></div></div><div class="project"><div class="project-number">03</div><div class="project-info"><div class="project-name">Follow-ups until they book or decline</div><div class="project-status">FOLLOWING UP</div></div></div></div></div><div class="panel"><div class="panel-title">PIPELINE STATUS</div><div class="panel-subtitle">Illustrative stages, not client data</div><div class="project-list"><div class="project"><div class="project-number">01</div><div class="project-info"><div class="project-name">New</div><div class="project-status">AWAITING REPLY</div></div></div><div class="project"><div class="project-number">02</div><div class="project-info"><div class="project-name">In follow-up</div><div class="project-status">NOT YET BOOKED</div></div></div><div class="project"><div class="project-number">03</div><div class="project-info"><div class="project-name">Booked</div><div class="project-status">HANDED TO YOUR TEAM</div></div></div></div></div></div></div></div></div></div>
+<div class="dashboard"><div class="browser-bar"><div class="browser-dots"><span></span><span></span><span></span></div><div class="browser-status"><i></i> AUTFlow STUDIO / LEAD RESPONSE SYSTEM</div><div class="browser-label">RESPOND / FOLLOW UP / BOOK</div></div><div class="dashboard-body"><aside class="sidebar"><div class="sidebar-title">System Setup</div><div class="sidebar-item active"><span class="sidebar-icon"></span>Inquiry Sources</div><div class="sidebar-item"><span class="sidebar-icon"></span>Instant Response</div><div class="sidebar-item"><span class="sidebar-icon"></span>Follow-Up Sequences</div><div class="sidebar-item"><span class="sidebar-icon"></span>Lead Pipeline</div><div class="sidebar-item"><span class="sidebar-icon"></span>Booking &amp; Reminders</div><div class="sidebar-separator"></div><div class="sidebar-title">Delivery</div><div class="sidebar-item"><span class="sidebar-icon"></span>Testing &amp; Handover</div><div class="sidebar-item"><span class="sidebar-icon"></span>Optional Management</div></aside><div class="dashboard-main"><div class="dashboard-header"><div><div class="dashboard-eyebrow">BUILT FOR HOME-SERVICE COMPANIES</div><div class="dashboard-heading">Fewer inquiries slipping through the cracks.</div></div><div class="dashboard-filter">ILLUSTRATIVE EXAMPLE</div></div><div class="stats"><div class="stat"><div class="stat-label">01 / CAPTURE</div><div class="stat-value" style="white-space:normal;font-size:13px;line-height:1.35">Every inquiry</div><div class="stat-change">From your agreed sources</div></div><div class="stat"><div class="stat-label">02 / RESPOND</div><div class="stat-value" style="white-space:normal;font-size:13px;line-height:1.35">Prompt first reply</div><div class="stat-change">Automated, not forgotten</div></div><div class="stat"><div class="stat-label">03 / FOLLOW UP</div><div class="stat-value" style="white-space:normal;font-size:13px;line-height:1.35">Consistent sequences</div><div class="stat-change">For prospects who haven't booked</div></div><div class="stat"><div class="stat-label">04 / BOOK</div><div class="stat-value" style="white-space:normal;font-size:13px;line-height:1.35">Clear next step</div><div class="stat-change">Booking &amp; reminders</div></div></div><div class="dashboard-grid"><div class="panel"><div class="panel-title">HOW A NEW INQUIRY IS HANDLED</div><div class="panel-subtitle">From first contact to booking, step by step</div><div class="project-list"><div class="project"><div class="project-number">01</div><div class="project-info"><div class="project-name">New inquiry captured and logged</div><div class="project-status">CAPTURE</div></div></div><div class="project"><div class="project-number">02</div><div class="project-info"><div class="project-name">Initial response sent automatically</div><div class="project-status">RESPOND</div></div></div><div class="project"><div class="project-number">03</div><div class="project-info"><div class="project-name">Follow-up until booked or closed</div><div class="project-status">FOLLOW UP</div></div></div></div></div><div class="panel"><div class="panel-title">TWO WAYS TO GET IT</div><div class="panel-subtitle">One system, your choice of support</div><div class="project-list"><div class="project"><div class="project-number">01</div><div class="project-info"><div class="project-name">One-Time Setup</div><div class="project-status">YOU RUN IT</div></div><div class="project-price">$799</div></div><div class="project"><div class="project-number">02</div><div class="project-info"><div class="project-name">Managed System</div><div class="project-status">WE RUN IT WITH YOU</div></div><div class="project-price">$799 + $297/mo</div></div></div></div></div></div></div></div></div>
+</div>
+</div>
+</section>
+
+<section class="section-border" id="problem">
+<div class="container section-padding">
+<div class="center-heading reveal-scale">
+<div class="eyebrow"><span class="eyebrow-line"></span> THE COST OF A SLOW REPLY <span class="eyebrow-line"></span></div>
+<h2>The Inquiry Is Already Coming In. <span class="muted">The Follow-Up Isn't.</span></h2>
+<p class="section-description centered">Your marketing and referrals already bring in people who want a quote or an appointment. When a call goes unanswered, a message waits for hours, or a follow-up never happens, that prospect often moves on to the next company. That's a missed opportunity you already paid to create.</p>
+</div>
+<div class="feature-grid reveal-scale">
+<article class="feature-card"><div class="feature-icon">01</div><div class="feature-title">SLOW RESPONSES</div><div class="feature-description">New inquiries arrive while your team is on a roof, on a job or off the clock. The longer a prospect waits, the easier it is for a competitor to answer first.</div></article>
+<article class="feature-card"><div class="feature-icon">02</div><div class="feature-title">MISSED CALLS, NO FOLLOW-UP</div><div class="feature-description">A missed call is easy to lose track of. Without a process, many never get a call back or a message.</div></article>
+<article class="feature-card"><div class="feature-icon">03</div><div class="feature-title">INCONSISTENT, DISORGANIZED LEADS</div><div class="feature-description">Interested prospects get lost in inboxes and notes. Without a clear pipeline, it's hard to see who needs a reply and who never reached booking.</div></article>
+</div>
+</div>
+</section>
+
+<section class="section-border" id="how-we-work">
+<div class="container section-padding">
+<div class="center-heading reveal-scale">
+<div class="eyebrow"><span class="eyebrow-line"></span> HOW IT WORKS <span class="eyebrow-line"></span></div>
+<h2>Four Steps. <span class="muted">No Inquiry Left Hanging.</span></h2>
+</div>
+<div class="steps-grid reveal-scale process-compact">
+<article class="feature-card"><div class="feature-icon">01</div><div class="feature-title">CAPTURE</div><div class="feature-description">New inquiries from your agreed sources are collected in one organized place.</div></article>
+<article class="feature-card"><div class="feature-icon">02</div><div class="feature-title">RESPOND</div><div class="feature-description">Each prospect gets a prompt, automated first reply so they know you've received their request.</div></article>
+<article class="feature-card"><div class="feature-icon">03</div><div class="feature-title">FOLLOW UP</div><div class="feature-description">Prospects who haven't booked receive organized, consistent follow-up instead of silence.</div></article>
+<article class="feature-card"><div class="feature-icon">04</div><div class="feature-title">BOOK</div><div class="feature-description">Prospects are guided toward a booked appointment, with reminders where your existing tools support them.</div></article>
+</div>
+<p class="section-note">Results depend on your business, your inquiry volume and how you handle the conversations. We don't guarantee bookings or revenue.</p>
 </div>
 </section>
 
 <section class="section-border" id="solutions">
 <div class="container section-padding">
 <div class="center-heading reveal-scale">
-<div class="eyebrow"><span class="eyebrow-line"></span> THE PROBLEM <span class="eyebrow-line"></span></div>
-<h2>A Slow Reply Can Cost <span class="muted">You the Job.</span></h2>
-<p class="section-description centered">When someone asks for a quote, they often contact more than one company. If your reply comes late, or the follow-up never happens, that job can go to someone else. We build the system that stops this from happening quietly.</p>
-</div>
-<div class="feature-grid reveal-scale">
-<article class="feature-card"><div class="feature-icon">01</div><div class="feature-title">THE INQUIRY ARRIVES</div><div class="request-answer">A form, a call, an ad lead.</div><div class="feature-description">A potential customer reaches out and is ready to talk to someone.</div></article>
-<article class="feature-card"><div class="feature-icon">02</div><div class="feature-title">THE RESPONSE IS DELAYED</div><div class="request-answer">Calls missed. Replies late.</div><div class="feature-description">Your team is on a job site, and the inquiry waits. Follow-up depends on who remembers.</div></article>
-<article class="feature-card"><div class="feature-icon">03</div><div class="feature-title">THE JOB GOES ELSEWHERE</div><div class="request-answer">They call the next company.</div><div class="feature-description">The opportunity is gone before it ever became a booked appointment.</div></article>
-</div>
-<p class="section-description centered" style="margin-top:50px">Our Lead Response &amp; Follow-Up System answers new inquiries, follows up with prospects who haven't booked, and keeps every lead organized, so fewer opportunities slip away.</p>
-</div>
-</section>
-
-<section class="section-border" id="how-it-works">
-<div class="container section-padding">
-<div class="center-heading reveal-scale">
-<div class="eyebrow"><span class="eyebrow-line"></span> HOW IT WORKS <span class="eyebrow-line"></span></div>
-<h2>Four Steps. <span class="muted">One Clear Outcome.</span></h2>
-</div>
-<div class="steps-grid reveal-scale process-compact">
-<article class="feature-card"><div class="feature-icon">01</div><div class="feature-title">CAPTURE</div><div class="feature-description">New inquiries are collected from the sources we agree on together.</div></article>
-<article class="feature-card"><div class="feature-icon">02</div><div class="feature-title">RESPOND</div><div class="feature-description">Every new inquiry receives an initial response without waiting for someone to be free.</div></article>
-<article class="feature-card"><div class="feature-icon">03</div><div class="feature-title">FOLLOW UP</div><div class="feature-description">Prospects who haven't booked receive an organized follow-up sequence.</div></article>
-<article class="feature-card"><div class="feature-icon">04</div><div class="feature-title">CONVERT</div><div class="feature-description">Interested prospects move toward booking, and their status stays organized for your team.</div></article>
-</div>
-</div>
-</section>
-
-<section class="section-border" id="pricing">
-<div class="container section-padding">
-<div class="center-heading reveal-scale">
-<div class="eyebrow"><span class="eyebrow-line"></span> ONE SERVICE, TWO OPTIONS <span class="eyebrow-line"></span></div>
-<h2>Lead Response &amp; <span class="muted">Follow-Up System.</span></h2>
-<p class="section-description centered">The same system either way. The difference is what happens after delivery: you run it yourself, or we keep managing it.</p>
+<div class="eyebrow"><span class="eyebrow-line"></span> ONE SERVICE, TWO WAYS TO GET IT <span class="eyebrow-line"></span></div>
+<h2>Lead Response &amp; Follow-Up System. <span class="muted">Choose Your Support.</span></h2>
+<p class="section-description centered">Both options include the same complete system. The only difference is whether you run it yourself or have us manage it.</p>
 </div>
 <div class="pricing-grid reveal-scale">
 <article class="pricing-card">
-<div class="pricing-label">OPTION 1 · YOU RUN IT</div>
+<div class="pricing-label">OPTION 01</div>
 <div class="pricing-name">One-Time Setup</div>
-<div class="pricing-price"><span class="pricing-amount">$799</span><span class="pricing-cadence">one-time payment</span></div>
-<div class="pricing-desc">We build and hand over the system. After delivery, you operate and maintain it independently.</div>
+<div class="pricing-price"><span class="pricing-amount">$799</span><span class="pricing-cadence">— One-time payment</span></div>
+<p class="pricing-desc">A complete, configured lead response and follow-up system, handed over so you can operate it independently.</p>
 <div class="check-list">
-<div class="check-item"><span class="check">✓</span>Complete setup of the agreed system</div>
-<div class="check-item"><span class="check">✓</span>Connection to 1–2 agreed inquiry sources</div>
-<div class="check-item"><span class="check">✓</span>Automated initial responses</div>
-<div class="check-item"><span class="check">✓</span>Organized follow-up sequence</div>
-<div class="check-item"><span class="check">✓</span>Basic lead pipeline for inquiry status</div>
-<div class="check-item"><span class="check">✓</span>Booking and reminders where your existing tools support it</div>
-<div class="check-item"><span class="check">✓</span>Testing, quality checks and full handover</div>
-<div class="check-item"><span class="check">✓</span>Basic training for your team</div>
-<div class="check-item"><span class="check">✓</span>14 days of post-delivery fixes for implementation defects</div>
-<div class="check-item"><span class="check">✓</span>No ongoing monitoring or optimization</div>
+<div class="check-item"><span class="check">✓</span>Setup and connection of 1–2 agreed inquiry sources</div>
+<div class="check-item"><span class="check">✓</span>Automated initial responses to incoming inquiries</div>
+<div class="check-item"><span class="check">✓</span>Organized follow-up sequences for prospects who haven't booked</div>
+<div class="check-item"><span class="check">✓</span>Basic lead pipeline to track prospect status</div>
+<div class="check-item"><span class="check">✓</span>Booking and reminders where supported by your existing tools</div>
+<div class="check-item"><span class="check">✓</span>Testing and quality assurance</div>
+<div class="check-item"><span class="check">✓</span>Complete handover and basic training</div>
+<div class="check-item"><span class="check">✓</span>14-day post-delivery period for fixing implementation defects</div>
 </div>
-<a class="button button-secondary magnetic" href="https://www.instagram.com/autflow.ah/" rel="noopener noreferrer" target="_blank">Get Your Lead System <span>↗</span></a>
+<p class="pricing-sub" style="margin-bottom:22px">After delivery you operate and maintain the system. No ongoing monitoring or monthly service is included.</p>
+<a class="button button-secondary magnetic" href="https://www.instagram.com/autflow.ah/" rel="noopener noreferrer" target="_blank">Message Us on Instagram <span>↗</span></a>
 </article>
 <article class="pricing-card featured">
-<span class="pricing-badge">We keep managing it</span>
-<div class="pricing-label">OPTION 2 · WE MANAGE IT</div>
+<div class="pricing-badge">Setup + Management</div>
+<div class="pricing-label">OPTION 02</div>
 <div class="pricing-name">Managed System</div>
-<div class="pricing-price"><span class="pricing-amount">$799</span><span class="pricing-cadence">setup</span><span class="pricing-amount">+ $297</span><span class="pricing-cadence">/ month</span></div>
-<div class="pricing-desc">Everything in One-Time Setup, plus ongoing management of the system we built.</div>
+<div class="pricing-price"><span class="pricing-amount">$799</span><span class="pricing-plus">+ $297/month</span></div>
+<p class="pricing-desc">The same complete system, plus ongoing management so it keeps working and improving. The monthly fee covers management and maintenance, not a software product.</p>
 <div class="check-list">
-<div class="check-item"><span class="check">✓</span>Everything in One-Time Setup</div>
-<div class="check-item"><span class="check">✓</span>Ongoing system monitoring</div>
-<div class="check-item"><span class="check">✓</span>Fixes for operational issues within the agreed scope</div>
-<div class="check-item"><span class="check">✓</span>Continuous improvement of response and follow-up workflows</div>
+<div class="check-item"><span class="check">✓</span>Everything in the One-Time Setup</div>
+<div class="check-item"><span class="check">✓</span>Continuous system monitoring</div>
+<div class="check-item"><span class="check">✓</span>Fixing operational issues within the agreed scope</div>
+<div class="check-item"><span class="check">✓</span>Improving response and follow-up workflows</div>
 <div class="check-item"><span class="check">✓</span>Periodic performance reviews</div>
 <div class="check-item"><span class="check">✓</span>Monthly report on inquiries, follow-ups and bookings</div>
-<div class="check-item"><span class="check">✓</span>Ongoing support within defined limits</div>
+<div class="check-item"><span class="check">✓</span>Ongoing technical support within the agreed scope</div>
 </div>
-<a class="button button-primary magnetic" href="https://www.instagram.com/autflow.ah/" rel="noopener noreferrer" target="_blank">Get Your Lead System <span>↗</span></a>
+<p class="pricing-sub" style="margin-bottom:22px">$799 is the one-time setup fee. $297/month is the additional recurring management fee.</p>
+<a class="button button-primary magnetic" href="https://www.instagram.com/autflow.ah/" rel="noopener noreferrer" target="_blank">Message Us on Instagram <span>↗</span></a>
 </article>
 </div>
-<p class="section-description centered" style="margin-top:40px">Third-party software subscriptions, messaging and SMS fees, and usage charges are separate and paid to those providers. The $297/month covers management of your system, not unlimited custom development or unrelated technical work.</p>
-</div>
-</section>
-
-<section class="section-border" id="process">
-<div class="container section-padding">
-<div class="center-heading reveal-scale">
-<div class="eyebrow"><span class="eyebrow-line"></span> OUR PROCESS <span class="eyebrow-line"></span></div>
-<h2>From First Conversation <span class="muted">to Launch.</span></h2>
-<p class="section-description centered">We confirm timing after reviewing your tools and inquiry sources, so you never get a promise we can't keep.</p>
-</div>
-<div class="flow-diagram reveal-scale">
-<div class="flow-node">1 · Initial conversation about your business and inquiry sources</div><div class="flow-arrow">↓</div>
-<div class="flow-node">2 · Define the agreed system scope</div><div class="flow-arrow">↓</div>
-<div class="flow-node">3 · Build and connect the system</div><div class="flow-arrow">↓</div>
-<div class="flow-node">4 · Test the complete workflow</div><div class="flow-arrow">↓</div>
-<div class="flow-node">5 · Launch and hand over, or continue with monthly management</div>
-</div>
-</div>
-</section>
-
-<section class="section-border" id="faq">
-<div class="container section-padding">
-<div class="center-heading reveal-scale">
-<div class="eyebrow"><span class="eyebrow-line"></span> FAQ <span class="eyebrow-line"></span></div>
-<h2>Straight <span class="muted">Answers.</span></h2>
-</div>
-<div class="split-grid reveal-scale">
-<article class="feature-card"><div class="feature-title">WHAT TYPES OF BUSINESSES DO YOU WORK WITH?</div><div class="feature-description">Home service businesses that get inquiries from their website, advertising or other channels. Roofing companies are our starting focus, but the system is built for home services in general.</div></article>
-<article class="feature-card"><div class="feature-title">WHAT HAPPENS AFTER THE $799 SETUP?</div><div class="feature-description">We hand the system over and train your team. You operate and maintain it yourself. There is no ongoing monitoring, and we fix implementation defects for 14 days after delivery.</div></article>
-<article class="feature-card"><div class="feature-title">WHAT IS INCLUDED IN THE $297 MONTHLY MANAGEMENT?</div><div class="feature-description">Monitoring, fixes within the agreed scope, workflow improvements, periodic reviews, a monthly report on inquiries, follow-ups and bookings, and support within defined limits. It does not cover unlimited custom development or unrelated technical work.</div></article>
-<article class="feature-card"><div class="feature-title">ARE SOFTWARE AND MESSAGING COSTS INCLUDED?</div><div class="feature-description">No. Third-party software subscriptions, messaging and SMS fees, and usage charges are separate. We tell you what applies to your setup before we start.</div></article>
-<article class="feature-card"><div class="feature-title">CAN IT WORK WITH OUR EXISTING TOOLS?</div><div class="feature-description">Often, but not always. We review your current tools and inquiry sources first and tell you plainly what can be connected. We don't claim compatibility with every platform.</div></article>
-<article class="feature-card"><div class="feature-title">HOW LONG DOES IMPLEMENTATION TAKE?</div><div class="feature-description">It depends on your tools and the inquiry sources we connect. After our first conversation, we confirm a realistic timeline.</div></article>
-</div>
+<p class="section-note">Third-party software subscriptions, messaging fees and usage charges may be separate and are paid to the providers.</p>
 </div>
 </section>
 
@@ -531,9 +449,9 @@ footer { border-top: 1px solid rgba(255,255,255,.07); }
 <div class="container">
 <div class="reveal-scale">
 <div class="final-icon">↗</div>
-<h2>Stop Letting Potential Jobs <span class="muted">Slip Away.</span></h2>
-<p>Let's build a better response and follow-up system for your business. Message us on Instagram to get started.</p>
-<div class="final-actions"><div class="hero-actions"><a class="button button-primary magnetic" href="https://www.instagram.com/autflow.ah/" rel="noopener noreferrer" target="_blank">Get Started <span>↗</span></a></div><span class="final-handle">@autflow.ah</span></div>
+<h2>Stop Losing Inquiries. <span class="muted">Start Following Up.</span></h2>
+<p>If your company already gets inquiries but some go unanswered or never reach booking, send us a message. We'll talk through your situation and whether this system is a fit.</p>
+<div class="final-actions"><div class="hero-actions"><a class="button button-primary magnetic" href="https://www.instagram.com/autflow.ah/" rel="noopener noreferrer" target="_blank">Message Us on Instagram <span>↗</span></a></div><span class="final-handle">@autflow.ah</span></div>
 </div>
 </div>
 </section>
@@ -545,13 +463,13 @@ footer { border-top: 1px solid rgba(255,255,255,.07); }
 <div class="footer-mark">A</div>
 <div>
 <div class="footer-name">AutFlow Studio</div>
-<div class="footer-tagline">Lead response &amp; follow-up systems for home service businesses.</div>
+<div class="footer-tagline">Lead response &amp; follow-up systems for home-service businesses.</div>
 </div>
 </div>
 </div>
 <div class="footer-bottom">
 <span>© <span id="year"></span> AutFlow Studio</span>
-<span>Respond faster. Follow up consistently. Book more potential jobs.</span>
+<span>Dashboard shown is an illustrative example, not customer results.</span>
 </div>
 </div>
 </footer>
@@ -612,9 +530,7 @@ document.querySelectorAll(".magnetic").forEach(button => {
     const rect = button.getBoundingClientRect();
     const x = event.clientX - rect.left;
     const y = event.clientY - rect.top;
-    const moveX = (x - rect.width / 2) * .13;
-    const moveY = (y - rect.height / 2) * .13;
-    gsap.to(button, { x: moveX, y: moveY, duration: .35, ease: "power3.out" });
+    gsap.to(button, { x: (x - rect.width / 2) * .13, y: (y - rect.height / 2) * .13, duration: .35, ease: "power3.out" });
   });
   button.addEventListener("mouseleave", () => {
     gsap.to(button, { x: 0, y: 0, duration: .7, ease: "elastic.out(1,.4)" });

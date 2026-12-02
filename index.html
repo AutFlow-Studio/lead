@@ -3,289 +3,600 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>AutFlow Studio — Business Systems Consultancy</title>
-<meta content="AutFlow Studio investigates how a business operates, identifies the problem worth solving, and designs and builds the technical system that fixes it." name="description"/>
-<meta content="#050505" name="theme-color"/>
+<title>AutFlow Studio — Business Systems Consultancy | Technology Chosen for the Problem</title>
 <link href="./AutFlow-logo.png" rel="icon" type="image/png"/>
+<link href="./AutFlow-logo.png" rel="shortcut icon" type="image/png"/>
+<meta content="AutFlow Studio investigates how a business operates, identifies the problem worth solving, and designs and builds the technical system that fixes it. Technology chosen for the problem, not the other way around." name="description"/>
+<meta content="website" property="og:type"/>
+<meta content="AutFlow Studio — Business Systems Consultancy" property="og:title"/>
+<meta content="Technology chosen for the problem, not the other way around. Tailored technical systems for business problems, in any industry." property="og:description"/>
+<meta content="https://autflow.online/" property="og:url"/>
+<meta content="AutFlow Studio" property="og:site_name"/>
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Space+Grotesk:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
-<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js" defer></script>
-<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/ScrollTrigger.min.js" defer></script>
-<script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js" defer></script>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&amp;family=Inter:wght@400;500;600;700&amp;family=Space+Grotesk:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
 <style>
-*{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:auto;width:100%;overflow-x:hidden}
-body{background:#050505;color:#fff;font-family:"Inter",sans-serif;line-height:1.6;overflow-x:hidden;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
-body.menu-open{overflow:hidden}
-a{text-decoration:none;color:inherit}
-button{border:none;font:inherit;cursor:pointer}
-::selection{background:#fff;color:#000}
-a:focus-visible,button:focus-visible{outline:2px solid #fff;outline-offset:3px}
-.skip{position:absolute;left:-999px;top:8px;background:#fff;color:#000;padding:10px 14px;border-radius:8px;z-index:1000}
-.skip:focus{left:8px}
-.container{width:min(1120px,calc(100% - 48px));margin:auto}
-.bg{position:fixed;inset:0;z-index:-10;background:#050505;pointer-events:none}
-.bg::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.025) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.025) 1px,transparent 1px);background-size:70px 70px;mask-image:linear-gradient(to bottom,#000,transparent 75%);-webkit-mask-image:linear-gradient(to bottom,#000,transparent 75%)}
+/* RESET */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: auto; width: 100%; overflow-x: hidden; }
+body { margin: 0; background: #050505; color: #fff; font-family: "Inter", sans-serif; overflow-x: hidden; line-height: 1.5; width: 100%; min-width: 0; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; text-rendering: optimizeLegibility; }
+body.menu-open { overflow: hidden; }
+a { text-decoration: none; color: inherit; }
+button { border: none; font: inherit; cursor: pointer; }
+img, video, svg { max-width: 100%; }
+::selection { background: #fff; color: #000; }
 
-/* NAV */
-.navbar{position:fixed;top:0;left:0;width:100%;z-index:500;border-bottom:1px solid transparent;transition:background .4s,border-color .4s}
-.navbar.scrolled{background:rgba(5,5,5,.8);border-color:rgba(255,255,255,.08);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
-.nav-inner{height:76px;display:flex;align-items:center;justify-content:space-between;gap:16px}
-.brand{display:flex;align-items:center;gap:12px}
-.brand-mark{width:38px;height:38px;display:grid;place-items:center;border:1px solid rgba(255,255,255,.14);border-radius:11px;background:rgba(255,255,255,.05);font:700 15px "Space Grotesk"}
-.brand-name{font:600 14px "Space Grotesk"}
-.brand-name span{color:rgba(255,255,255,.5)}
-.brand-sub{font-size:11px;color:rgba(255,255,255,.5);line-height:1.2}
-.nav-links{display:flex;align-items:center;gap:30px}
-.nav-links a{font-size:13px;color:rgba(255,255,255,.65);transition:color .25s}
-.nav-links a:hover{color:#fff}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 24px;border-radius:999px;font-size:14px;font-weight:600;transition:background .3s,border-color .3s,transform .25s;text-align:center}
-.btn-primary{background:#fff;color:#000}
-.btn-primary:hover{background:#e6e6e6;transform:translateY(-2px)}
-.btn-ghost{border:1px solid rgba(255,255,255,.14);color:rgba(255,255,255,.8);background:rgba(255,255,255,.03)}
-.btn-ghost:hover{border-color:rgba(255,255,255,.3);color:#fff}
-.nav-cta{min-height:40px;padding:0 18px;font-size:13px}
-.menu-btn{display:none;width:42px;height:42px;border:1px solid rgba(255,255,255,.12);border-radius:10px;background:rgba(255,255,255,.04);color:#fff;font-size:18px}
-.mobile-menu{display:none}
+/* GLOBAL */
+:root { --white: #fff; --muted: rgba(255,255,255,.42); --soft: rgba(255,255,255,.08); --border: rgba(255,255,255,.09); --panel: rgba(255,255,255,.025); }
+.container { width: min(1180px, calc(100% - 48px)); margin: auto; min-width: 0; }
+.section-border { border-top: 1px solid rgba(255,255,255,.07); }
+.section-padding { padding: 140px 0; }
+
+/* CUSTOM CURSOR */
+.cursor { position: fixed; width: 10px; height: 10px; border-radius: 50%; background: #fff; pointer-events: none; z-index: 9999; transform: translate(-50%, -50%); mix-blend-mode: difference; }
+.cursor-ring { position: fixed; width: 34px; height: 34px; border: 1px solid rgba(255,255,255,.4); border-radius: 50%; pointer-events: none; z-index: 9998; transform: translate(-50%, -50%); }
+
+/* BACKGROUND */
+.background { position: fixed; inset: 0; z-index: -10; overflow: hidden; background: #050505; pointer-events: none; }
+.background-grid { position: absolute; inset: 0; background-image: linear-gradient(rgba(255,255,255,.025) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.025) 1px, transparent 1px); background-size: 70px 70px; mask-image: linear-gradient(to bottom, black, transparent 80%); }
+.glow { position: absolute; border-radius: 50%; filter: blur(120px); opacity: .45; }
+.glow-1 { width: 650px; height: 650px; top: -300px; left: 50%; transform: translateX(-50%); background: rgba(255,255,255,.055); }
+.glow-2 { width: 400px; height: 400px; top: 900px; left: -200px; background: rgba(255,255,255,.025); }
+.glow-3 { width: 450px; height: 450px; top: 1600px; right: -200px; background: rgba(255,255,255,.025); }
+
+/* NAVBAR */
+.navbar { position: fixed; top: 0; left: 0; width: 100%; z-index: 500; border-bottom: 1px solid transparent; background: rgba(5,5,5,.25); backdrop-filter: blur(0); -webkit-backdrop-filter: blur(0); transition: background .4s ease, border-color .4s ease, backdrop-filter .4s ease; }
+.navbar.scrolled { background: rgba(5,5,5,.75); border-color: rgba(255,255,255,.07); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); }
+.nav-inner { height: 78px; display: flex; align-items: center; justify-content: space-between; min-width: 0; }
+.brand { display: flex; align-items: center; gap: 12px; min-width: 0; }
+.brand-mark { width: 38px; height: 38px; flex: 0 0 38px; display: grid; place-items: center; border: 1px solid rgba(255,255,255,.12); border-radius: 11px; background: linear-gradient(135deg, rgba(255,255,255,.1), rgba(255,255,255,.025)); box-shadow: 0 0 40px rgba(255,255,255,.035); }
+.brand-mark span { font-family: "Space Grotesk"; font-weight: 700; }
+.brand-name { font-family: "Space Grotesk"; font-size: 14px; font-weight: 600; white-space: nowrap; }
+.brand-name span { color: rgba(255,255,255,.5); }
+.brand-subtitle { font-size: 7px; letter-spacing: .25em; color: rgba(255,255,255,.45); text-transform: uppercase; white-space: nowrap; }
+.nav-links { display: flex; align-items: center; gap: 34px; }
+.nav-links a { font-size: 11px; color: rgba(255,255,255,.62); transition: color .25s ease; white-space: nowrap; }
+.nav-links a:hover { color: #fff; }
+.nav-button { padding: 11px 19px; border-radius: 999px; background: #fff; color: #000; font-size: 10px; font-weight: 700; transition: transform .25s ease, background .25s ease; white-space: nowrap; }
+.nav-button:hover { transform: translateY(-2px); background: #e9e9e9; }
+.mobile-menu-button { display: none; width: 40px; height: 40px; flex: 0 0 40px; border: 1px solid rgba(255,255,255,.1); border-radius: 10px; background: rgba(255,255,255,.04); color: white; }
+.mobile-menu { display: none; }
 
 /* HERO */
-.hero{min-height:100vh;display:flex;align-items:center;padding:150px 0 100px}
-.hero-title{font:600 clamp(44px,7vw,88px)/1 "Space Grotesk";letter-spacing:-.055em;max-width:980px}
-.hero-title .line{display:block;overflow:hidden;padding-bottom:.08em}
-.hero-title .line-inner{display:block}
-.hero-title .dim{color:rgba(255,255,255,.48)}
-.hero-desc{max-width:620px;margin-top:32px;color:rgba(255,255,255,.66);font-size:18px;line-height:1.7}
-.hero-actions{display:flex;gap:12px;margin-top:38px;flex-wrap:wrap}
-.hero-note{margin-top:40px;padding-top:22px;border-top:1px solid rgba(255,255,255,.09);max-width:620px;color:rgba(255,255,255,.5);font-size:14px}
+.hero { min-height: 100vh; padding-top: 175px; padding-bottom: 100px; position: relative; overflow: hidden; }
+.hero-content { max-width: 900px; margin: auto; text-align: center; position: relative; z-index: 2; min-width: 0; }
+.status-pill { display: inline-flex; align-items: center; gap: 9px; padding: 8px 14px; border: 1px solid rgba(255,255,255,.09); border-radius: 999px; background: rgba(255,255,255,.035); color: rgba(255,255,255,.62); font-size: 8px; text-transform: uppercase; letter-spacing: .18em; max-width: 100%; }
+.status-dot { width: 6px; height: 6px; flex: 0 0 6px; border-radius: 50%; background: #66e394; box-shadow: 0 0 15px rgba(102,227,148,.7); }
+.hero-title { margin-top: 28px; font-family: "Space Grotesk"; font-size: clamp(52px, 7.4vw, 92px); line-height: .95; letter-spacing: -.07em; font-weight: 600; overflow-wrap: normal; word-break: normal; }
+.hero-title .line { display: block; overflow: hidden; }
+.hero-title .line-inner { display: block; }
+.hero-title .muted { color: rgba(255,255,255,.48); }
+.hero-description { max-width: 650px; margin: 32px auto 0; color: rgba(255,255,255,.64); font-size: 15px; line-height: 1.9; }
+.hero-actions { margin-top: 34px; display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; }
+.button { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 48px; padding: 0 23px; border-radius: 999px; font-size: 11px; font-weight: 600; transition: background .3s ease, border-color .3s ease; max-width: 100%; text-align: center; }
+.button-primary { background: #fff; color: #000; }
+.button-secondary { background: rgba(255,255,255,.035); border: 1px solid rgba(255,255,255,.1); color: rgba(255,255,255,.75); }
+.button-secondary:hover { border-color: rgba(255,255,255,.2); color: #fff; }
 
-/* SECTIONS */
-section.s{border-top:1px solid rgba(255,255,255,.07);padding:130px 0}
-.s-label{color:rgba(255,255,255,.5);font-size:14px;margin-bottom:18px}
-h2{font:600 clamp(34px,4.6vw,56px)/1.05 "Space Grotesk";letter-spacing:-.05em;max-width:780px}
-h2 .dim{color:rgba(255,255,255,.48)}
-.lead{max-width:640px;margin-top:24px;color:rgba(255,255,255,.62);font-size:17px;line-height:1.75}
-.grid{display:grid;gap:14px;margin-top:60px}
-.g3{grid-template-columns:repeat(3,minmax(0,1fr))}
-.g2{grid-template-columns:repeat(2,minmax(0,1fr))}
-.card{padding:30px;border:1px solid rgba(255,255,255,.08);border-radius:16px;background:rgba(255,255,255,.02);transition:border-color .3s,background .3s}
-.card:hover{border-color:rgba(255,255,255,.18);background:rgba(255,255,255,.035)}
-.card h3{font:600 19px/1.3 "Space Grotesk";letter-spacing:-.02em}
-.card p{margin-top:12px;color:rgba(255,255,255,.58);font-size:15px;line-height:1.7}
+/* HERO ORBIT */
+.hero-orbit { position: absolute; width: 950px; height: 950px; left: 50%; top: 360px; transform: translateX(-50%); border: 1px solid rgba(255,255,255,.025); border-radius: 50%; pointer-events: none; }
+.hero-orbit::before { content: ""; position: absolute; inset: 80px; border: 1px solid rgba(255,255,255,.02); border-radius: 50%; }
+.orbit-dot { position: absolute; width: 6px; height: 6px; border-radius: 50%; background: white; box-shadow: 0 0 20px rgba(255,255,255,.7); left: 50%; top: 0; }
 
-/* APPROACH (true sequence) */
-.steps{margin-top:60px;border-top:1px solid rgba(255,255,255,.09);list-style:none;counter-reset:s}
-.steps li{display:grid;grid-template-columns:64px minmax(0,260px) minmax(0,1fr);gap:24px;padding:26px 0;border-bottom:1px solid rgba(255,255,255,.09);counter-increment:s;align-items:baseline}
-.steps li::before{content:counter(s,decimal-leading-zero);font:500 14px "Space Grotesk";color:rgba(255,255,255,.4)}
-.steps h3{font:600 19px "Space Grotesk";letter-spacing:-.02em}
-.steps p{color:rgba(255,255,255,.58);font-size:15px;line-height:1.7}
+/* DASHBOARD */
+.dashboard-wrapper { position: relative; width: 100%; max-width: 1120px; margin: 100px auto 0; perspective: 1400px; min-width: 0; }
+.dashboard-glow { position: absolute; width: 800px; height: 350px; left: 50%; top: 50%; transform: translate(-50%,-50%); border-radius: 50%; background: rgba(255,255,255,.035); filter: blur(100px); max-width: 90vw; }
+.dashboard { position: relative; width: 100%; max-width: 100%; border: 1px solid rgba(255,255,255,.12); border-radius: 20px; overflow: hidden; background: #090909; box-shadow: 0 70px 150px rgba(0,0,0,.75), 0 0 100px rgba(255,255,255,.025); transform-origin: center top; will-change: transform; }
+.browser-bar { min-height: 45px; height: 45px; display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 0 16px; border-bottom: 1px solid rgba(255,255,255,.07); }
+.browser-dots { display: flex; gap: 6px; flex: 0 0 auto; }
+.browser-dots span { width: 8px; height: 8px; border-radius: 50%; background: rgba(255,255,255,.13); }
+.browser-status { display: flex; align-items: center; gap: 7px; color: rgba(255,255,255,.7); font-size: 9px; min-width: 0; text-align: center; }
+.browser-status i { width: 6px; height: 6px; flex: 0 0 6px; border-radius: 50%; background: #5cdf8d; }
+.browser-label { color: rgba(255,255,255,.5); font-size: 8px; letter-spacing: .2em; white-space: nowrap; }
+.dashboard-body { display: grid; grid-template-columns: 210px minmax(0, 1fr); min-height: 460px; min-width: 0; }
+.sidebar { padding: 22px 15px; border-right: 1px solid rgba(255,255,255,.07); min-width: 0; }
+.sidebar-title { margin-bottom: 14px; color: rgba(255,255,255,.4); font-size: 7px; letter-spacing: .2em; text-transform: uppercase; }
+.sidebar-item { display: flex; align-items: center; gap: 9px; padding: 10px; margin-bottom: 3px; border-radius: 8px; color: rgba(255,255,255,.5); font-size: 9px; transition: .25s ease; }
+.sidebar-item:hover { background: rgba(255,255,255,.035); color: #fff; }
+.sidebar-item.active { background: rgba(255,255,255,.065); color: #fff; }
+.sidebar-icon { width: 12px; height: 12px; flex: 0 0 12px; border: 1px solid currentColor; border-radius: 3px; opacity: .6; }
+.sidebar-separator { height: 1px; background: rgba(255,255,255,.06); margin: 27px 0 18px; }
+.dashboard-main { padding: 28px; min-width: 0; overflow: hidden; }
+.dashboard-header { display: flex; justify-content: space-between; align-items: flex-end; gap: 20px; min-width: 0; }
+.dashboard-header > div:first-child { min-width: 0; }
+.dashboard-eyebrow { color: rgba(255,255,255,.5); font-size: 7px; letter-spacing: .2em; text-transform: uppercase; }
+.dashboard-heading { margin-top: 7px; font-size: 23px; letter-spacing: -.04em; overflow-wrap: break-word; }
+.dashboard-filter { padding: 8px 11px; border: 1px solid rgba(255,255,255,.08); border-radius: 7px; color: rgba(255,255,255,.5); font-size: 7px; flex: 0 0 auto; white-space: nowrap; }
+.stats { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 9px; margin-top: 28px; }
+.stat { padding: 15px; border: 1px solid rgba(255,255,255,.07); border-radius: 11px; background: rgba(255,255,255,.018); min-width: 0; }
+.stat-label { color: rgba(255,255,255,.42); font-size: 7px; overflow-wrap: break-word; }
+.stat-value { margin-top: 6px; font-size: 17px; white-space: nowrap; }
+.stat-change { margin-top: 3px; color: #62db8b; font-size: 7px; overflow-wrap: break-word; }
+.dashboard-grid { display: grid; grid-template-columns: minmax(0,1.5fr) minmax(0,1fr); gap: 11px; margin-top: 12px; min-width: 0; }
+.panel { padding: 17px; border: 1px solid rgba(255,255,255,.07); border-radius: 12px; background: rgba(255,255,255,.018); min-width: 0; }
+.panel-title { font-size: 9px; }
+.panel-subtitle { margin-top: 3px; color: rgba(255,255,255,.42); font-size: 7px; overflow-wrap: break-word; }
+.project-list { display: flex; flex-direction: column; gap: 7px; margin-top: 17px; }
+.project { display: flex; align-items: center; gap: 10px; padding: 9px; border: 1px solid rgba(255,255,255,.05); border-radius: 8px; background: rgba(0,0,0,.25); min-width: 0; }
+.project-number { width: 27px; height: 27px; flex: 0 0 27px; display: grid; place-items: center; border-radius: 6px; background: rgba(255,255,255,.05); color: rgba(255,255,255,.45); font-size: 7px; }
+.project-info { flex: 1; min-width: 0; }
+.project-name { color: rgba(255,255,255,.8); font-size: 8px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.project-status { margin-top: 2px; color: rgba(255,255,255,.4); font-size: 6px; }
+.project-price { color: rgba(255,255,255,.6); font-size: 8px; flex: 0 0 auto; white-space: nowrap; }
 
-/* EXAMPLE */
-.example{margin-top:60px;padding:42px;border:1px solid rgba(255,255,255,.14);border-radius:22px;background:rgba(255,255,255,.035)}
-.example .tag{display:inline-block;padding:6px 12px;border:1px solid rgba(255,255,255,.14);border-radius:999px;color:rgba(255,255,255,.65);font-size:13px}
-.example h3{margin-top:22px;font:600 28px/1.2 "Space Grotesk";letter-spacing:-.03em;max-width:640px}
-.example-cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;margin-top:34px}
-.example-cols h4{font:600 13px "Inter";color:rgba(255,255,255,.5);margin-bottom:8px}
-.example-cols p{color:rgba(255,255,255,.72);font-size:15px;line-height:1.7}
-.example small{display:block;margin-top:30px;color:rgba(255,255,255,.42);font-size:13px}
+/* SECTION HEADINGS */
+.eyebrow { display: flex; align-items: center; gap: 8px; margin-bottom: 19px; color: rgba(255,255,255,.45); font-size: 8px; text-transform: uppercase; letter-spacing: .22em; }
+.eyebrow-line { width: 27px; height: 1px; flex: 0 0 27px; background: rgba(255,255,255,.3); }
+h2 { font-family: "Space Grotesk"; font-size: clamp(40px,5vw,60px); line-height: 1; letter-spacing: -.06em; font-weight: 600; overflow-wrap: break-word; }
+h2 .muted { color: rgba(255,255,255,.48); }
+.section-description { max-width: 500px; color: rgba(255,255,255,.6); font-size: 13px; line-height: 1.9; }
+.section-description.centered { max-width: 620px; margin: 24px auto 0; text-align: center; }
+.center-heading { max-width: 800px; margin: auto; text-align: center; min-width: 0; }
+.center-heading .eyebrow { justify-content: center; }
 
-/* CTA */
-.cta{text-align:center}
-.cta h2{margin:auto}
-.cta .lead{margin:24px auto 0}
-.cta .hero-actions{justify-content:center}
-.mail{display:block;margin-top:22px;color:rgba(255,255,255,.55);font-size:15px}
-.mail a{color:#fff;border-bottom:1px solid rgba(255,255,255,.35)}
+/* FEATURES */
+.feature-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 13px; margin-top: 65px; }
+.feature-card { position: relative; min-height: 230px; padding: 28px; overflow: hidden; border: 1px solid rgba(255,255,255,.07); border-radius: 17px; background: rgba(255,255,255,.018); transform-style: preserve-3d; will-change: transform; transition: border-color .3s ease, background .3s ease; min-width: 0; }
+.feature-card::after { content: ""; position: absolute; width: 180px; height: 180px; top: -100px; right: -100px; border-radius: 50%; background: rgba(255,255,255,.035); filter: blur(35px); transition: .4s ease; }
+.feature-card:hover { border-color: rgba(255,255,255,.16); background: rgba(255,255,255,.035); }
+.feature-card:hover::after { background: rgba(255,255,255,.09); }
+.feature-icon { width: 43px; height: 43px; flex: 0 0 43px; display: grid; place-items: center; border: 1px solid rgba(255,255,255,.1); border-radius: 11px; background: rgba(255,255,255,.04); font-size: 15px; }
+.feature-title { margin-top: 28px; font-family: "Space Grotesk"; font-size: 15px; overflow-wrap: break-word; }
+.feature-description { margin-top: 10px; color: rgba(255,255,255,.55); font-size: 10px; line-height: 1.8; }
+.check-list { display: flex; flex-direction: column; gap: 11px; margin-top: 28px; }
+.check-item { display: flex; align-items: center; gap: 10px; color: rgba(255,255,255,.72); font-size: 10px; min-width: 0; }
+.check { width: 20px; height: 20px; flex: 0 0 20px; display: grid; place-items: center; border-radius: 50%; background: rgba(255,255,255,.07); font-size: 9px; }
+.steps-grid { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 13px; margin-top: 65px; }
+.steps-grid .feature-card { min-height: 200px; }
+.process-compact .feature-card { min-height:160px; }
+.section-note { max-width: 620px; margin: 28px auto 0; text-align: center; color: rgba(255,255,255,.38); font-size: 10px; line-height: 1.8; }
+
+/* PRICING */
+.pricing-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 16px; margin-top: 65px; }
+.pricing-card { position: relative; padding: 42px; border: 1px solid rgba(255,255,255,.08); border-radius: 22px; background: rgba(255,255,255,.018); overflow: hidden; min-width: 0; display: flex; flex-direction: column; }
+.pricing-card.featured { border-color: rgba(255,255,255,.22); background: linear-gradient(135deg, rgba(255,255,255,.06), rgba(255,255,255,.015)); }
+.pricing-badge { position: absolute; top: 22px; right: 22px; padding: 6px 10px; border: 1px solid rgba(102,227,148,.35); border-radius: 999px; background: rgba(102,227,148,.08); color: #7be8a4; font-size: 7px; letter-spacing: .16em; text-transform: uppercase; }
+.pricing-label { color: rgba(255,255,255,.45); font-size: 7px; letter-spacing: .2em; text-transform: uppercase; }
+.pricing-name { margin-top: 14px; font-family: "Space Grotesk"; font-size: 21px; letter-spacing: -.03em; }
+.pricing-price { margin-top: 16px; display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+.pricing-amount { font-family: "Space Grotesk"; font-size: 40px; letter-spacing: -.03em; }
+.pricing-cadence { color: rgba(255,255,255,.45); font-size: 11px; }
+.pricing-plus { font-family: "Space Grotesk"; font-size: 17px; font-weight: 500; letter-spacing: -.01em; color: rgba(255,255,255,.72); white-space: nowrap; }
+.pricing-sub { margin-top: 6px; color: rgba(255,255,255,.4); font-size: 9px; }
+.pricing-desc { margin-top: 18px; color: rgba(255,255,255,.5); font-size: 10px; line-height: 1.8; max-width: 400px; }
+.pricing-card .check-list { margin-top: 24px; margin-bottom: 28px; }
+.pricing-card .check-item { align-items: flex-start; line-height: 1.5; }
+.pricing-card .button { width: 100%; justify-content: center; margin-top: auto; }
+
+/* FINAL CTA */
+.final-cta { padding: 160px 0; text-align: center; }
+.final-icon { width: 50px; height: 50px; display: grid; place-items: center; margin: 0 auto 25px; border: 1px solid rgba(255,255,255,.1); border-radius: 14px; background: rgba(255,255,255,.04); }
+.final-cta p { max-width: 550px; margin: 25px auto 0; color: rgba(255,255,255,.55); font-size: 12px; line-height: 1.9; }
+.final-actions { display: flex; flex-direction: column; align-items: center; gap: 12px; margin-top: 30px; }
+.final-actions .hero-actions { margin-top: 0; }
+.final-handle { display:block; margin-top:12px; color:rgba(255,255,255,.38); font:9px "DM Mono",monospace; letter-spacing:.12em; }
 
 /* FOOTER */
-footer{border-top:1px solid rgba(255,255,255,.07);padding:36px 0;color:rgba(255,255,255,.45);font-size:13px}
-.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
-.foot a:hover{color:#fff}
+footer { border-top: 1px solid rgba(255,255,255,.07); }
+.footer-inner { min-height: 140px; display: flex; align-items: center; justify-content: space-between; min-width: 0; }
+.footer-brand { display: flex; align-items: center; gap: 10px; min-width: 0; }
+.footer-mark { width: 32px; height: 32px; flex: 0 0 32px; display: grid; place-items: center; border: 1px solid rgba(255,255,255,.1); border-radius: 9px; font-family: "Space Grotesk"; font-size: 11px; font-weight: 700; }
+.footer-name { font-size: 11px; }
+.footer-tagline { margin-top: 3px; color: rgba(255,255,255,.4); font-size: 7px; text-transform: uppercase; letter-spacing: .15em; overflow-wrap: break-word; }
+.footer-bottom { display: flex; justify-content: space-between; gap: 20px; padding: 18px 0; border-top: 1px solid rgba(255,255,255,.05); color: rgba(255,255,255,.38); font-size: 7px; min-width: 0; }
+.footer-bottom span { min-width: 0; overflow-wrap: break-word; }
 
-@media(max-width:960px){
-.nav-links,.nav-cta{display:none}
-.menu-btn{display:block}
-.mobile-menu.active{display:flex;flex-direction:column;gap:18px;padding:22px 24px 28px;border-top:1px solid rgba(255,255,255,.07);background:rgba(5,5,5,.97)}
-.mobile-menu a{color:rgba(255,255,255,.75);font-size:16px}
-.g3{grid-template-columns:repeat(2,minmax(0,1fr))}
-.example-cols{grid-template-columns:1fr;gap:22px}
-.steps li{grid-template-columns:48px 1fr}
-.steps li p{grid-column:2}
+/* RESPONSIVE — TABLET */
+@media(max-width:1100px) {
+  .container { width: min(100% - 40px, 1180px); }
+  .nav-links { gap: 22px; }
+  .dashboard-main { padding: 22px; }
+  .dashboard-heading { font-size: 20px; }
+  .stats { gap: 7px; }
+  .stat { padding: 12px; }
+  .dashboard-grid { gap: 8px; }
+  .panel { padding: 14px; }
+  .steps-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .pricing-grid { grid-template-columns: 1fr; }
 }
-@media(max-width:620px){
-.container{width:calc(100% - 32px)}
-.hero{padding:120px 0 70px}
-.hero-desc{font-size:16px}
-.hero-actions .btn{width:100%}
-section.s{padding:90px 0}
-.g3,.g2{grid-template-columns:1fr}
-.grid{margin-top:40px}
-.card{padding:24px}
-.example{padding:26px}
-.example h3{font-size:22px}
-.brand-sub{display:none}
+@media(max-width:900px) {
+  .nav-links, .nav-button { display: none; }
+  .mobile-menu-button { display: block; }
+  .mobile-menu.active { display: flex; flex-direction: column; gap: 18px; padding: 22px 24px 28px; border-top: 1px solid rgba(255,255,255,.06); background: rgba(5,5,5,.96); max-height: calc(100vh - 78px); overflow-y: auto; }
+  .mobile-menu a { color: rgba(255,255,255,.7); font-size: 13px; }
+  .dashboard-body { grid-template-columns: 165px minmax(0,1fr); }
+  .feature-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .stats { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .dashboard-grid { grid-template-columns: 1fr; }
+  .dashboard-main { padding: 20px; }
+  .hero-orbit { width: 800px; height: 800px; }
 }
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+@media(max-width:760px) {
+  .container { width: calc(100% - 32px); }
+  .nav-inner { height: 72px; }
+  .mobile-menu.active { max-height: calc(100vh - 72px); }
+  .hero { padding-top: 125px; padding-bottom: 70px; }
+  .hero-title { font-size: clamp(46px, 10vw, 64px); }
+  .hero-description { max-width: 600px; font-size: 13px; line-height: 1.8; }
+  .dashboard-wrapper { margin-top: 70px; }
+  .dashboard { border-radius: 16px; }
+  .browser-bar { padding: 0 12px; }
+  .browser-status { font-size: 8px; }
+  .dashboard-main { padding: 18px; }
+  .dashboard-heading { font-size: 18px; }
+  .section-padding { padding: 105px 0; }
+  h2 { font-size: clamp(38px, 8vw, 52px); }
+  .feature-card { padding: 24px; }
+  .final-cta { padding: 120px 0; }
+  .footer-bottom { gap: 12px; }
+  .steps-grid { grid-template-columns: 1fr; }
+}
+@media(max-width:620px) {
+  .container { width: calc(100% - 30px); max-width: none; }
+  .cursor, .cursor-ring { display: none; }
+  .brand { gap: 9px; }
+  .brand-mark { width: 35px; height: 35px; flex-basis: 35px; border-radius: 10px; }
+  .brand-name { font-size: 13px; }
+  .brand-subtitle { font-size: 6px; letter-spacing: .18em; }
+  .hero { padding-top: 125px; padding-bottom: 65px; }
+  .hero-orbit { width: 620px; height: 620px; top: 410px; }
+  .hero-orbit::before { inset: 55px; }
+  .status-pill { padding: 7px 11px; gap: 7px; font-size: 7px; letter-spacing: .12em; }
+  .hero-title { margin-top: 24px; font-size: clamp(38px, 12vw, 52px); letter-spacing: -.065em; line-height: .98; }
+  .hero-description { margin-top: 25px; font-size: 12px; line-height: 1.85; }
+  .hero-actions { margin-top: 28px; flex-direction: column; width: 100%; gap: 9px; }
+  .button { width: 100%; min-height: 48px; padding: 0 18px; font-size: 10px; }
+  .dashboard-wrapper { margin-top: 55px; width: 100%; }
+  .dashboard { border-radius: 14px; }
+  .browser-bar { height: 40px; min-height: 40px; padding: 0 10px; }
+  .browser-dots { gap: 5px; }
+  .browser-dots span { width: 7px; height: 7px; }
+  .browser-status { font-size: 7px; gap: 5px; }
+  .browser-status i { width: 5px; height: 5px; flex-basis: 5px; }
+  .browser-label { display: none; }
+  .dashboard-body { min-height: 0; grid-template-columns: 1fr; }
+  .sidebar { display: none; }
+  .dashboard-main { padding: 14px; }
+  .dashboard-header { align-items: flex-start; gap: 10px; }
+  .dashboard-eyebrow { font-size: 6px; letter-spacing: .15em; }
+  .dashboard-heading { margin-top: 5px; font-size: 16px; line-height: 1.2; }
+  .dashboard-filter { padding: 7px 8px; font-size: 6px; }
+  .stats { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 6px; margin-top: 20px; }
+  .stat { padding: 10px; border-radius: 9px; }
+  .stat-label { font-size: 6px; }
+  .stat-value { margin-top: 5px; font-size: 14px; }
+  .stat-change { font-size: 6px; }
+  .dashboard-grid { grid-template-columns: 1fr; gap: 7px; margin-top: 8px; }
+  .panel { padding: 12px; border-radius: 10px; }
+  .panel-title { font-size: 8px; }
+  .panel-subtitle { font-size: 6px; }
+  .project-list { gap: 5px; margin-top: 12px; }
+  .project { gap: 7px; padding: 7px; }
+  .project-number { width: 23px; height: 23px; flex-basis: 23px; font-size: 6px; }
+  .project-name { font-size: 7px; }
+  .project-status { font-size: 5px; }
+  .project-price { font-size: 7px; }
+  .section-padding { padding: 85px 0; }
+  .eyebrow { gap: 6px; margin-bottom: 15px; font-size: 7px; letter-spacing: .16em; }
+  .eyebrow-line { width: 22px; flex-basis: 22px; }
+  h2 { font-size: clamp(36px, 11vw, 48px); line-height: .98; }
+  .section-description { font-size: 11px; line-height: 1.85; }
+  .feature-grid { grid-template-columns: 1fr; gap: 9px; margin-top: 38px; }
+  .feature-card { min-height: 0; padding: 24px; border-radius: 15px; }
+  .feature-icon { width: 40px; height: 40px; flex-basis: 40px; }
+  .feature-title { margin-top: 22px; font-size: 13px; line-height: 1.35; }
+  .feature-description { margin-top: 9px; font-size: 9px; line-height: 1.75; }
+  .check-list { gap: 10px; margin-top: 23px; }
+  .check-item { align-items: flex-start; gap: 8px; font-size: 9px; line-height: 1.5; }
+  .check { margin-top: 1px; width: 18px; height: 18px; flex-basis: 18px; font-size: 8px; }
+  .process-compact .feature-card { min-height:0; }
+  .pricing-card { padding: 28px 22px; }
+  .pricing-amount { font-size: 32px; }
+  .pricing-plus { font-size: 15px; }
+  .pricing-badge { position: static; align-self: flex-start; margin-bottom: 12px; }
+  .final-cta { padding: 95px 0; }
+  .final-icon { width: 46px; height: 46px; margin-bottom: 21px; }
+  .final-cta p { margin-top: 21px; font-size: 10px; line-height: 1.85; }
+  .final-actions { margin-top: 26px; gap: 10px; }
+  .footer-inner { min-height: 0; padding: 32px 0; flex-direction: column; align-items: flex-start; gap: 25px; }
+  .footer-tagline { font-size: 6px; letter-spacing: .12em; }
+  .footer-bottom { flex-direction: column; gap: 8px; padding: 15px 0; font-size: 6px; line-height: 1.6; }
+}
+@media(max-width:380px) {
+  .container { width: calc(100% - 24px); }
+  .brand-name { font-size: 12px; }
+  .brand-subtitle { font-size: 5px; }
+  .mobile-menu-button { width: 37px; height: 37px; flex-basis: 37px; }
+  .hero { padding-top: 115px; }
+  .hero-title { font-size: 36px; }
+  .hero-description { font-size: 11px; }
+  .status-pill { font-size: 6px; letter-spacing: .09em; }
+  .browser-status { font-size: 6px; }
+  .dashboard-main { padding: 11px; }
+  .dashboard-heading { font-size: 14px; }
+  .dashboard-filter { font-size: 5px; padding: 6px; }
+  .stat { padding: 8px; }
+  .stat-value { font-size: 12px; }
+  .project { gap: 5px; }
+  .project-price { font-size: 6px; }
+  .feature-card { padding: 21px; }
+  .final-cta { padding: 85px 0; }
+}
+@media(prefers-reduced-motion:reduce) { * { animation: none !important; transition: none !important; } }
 </style>
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
-<div class="bg"></div>
+<div class="background">
+<div class="background-grid"></div>
+<div class="glow glow-1"></div>
+<div class="glow glow-2"></div>
+<div class="glow glow-3"></div>
+</div>
+<div class="cursor"></div>
+<div class="cursor-ring"></div>
 
 <header class="navbar">
 <div class="container nav-inner">
-<a class="brand" href="#top" aria-label="AutFlow Studio home">
-<div class="brand-mark">A</div>
-<div><div class="brand-name">AutFlow <span>Studio</span></div><div class="brand-sub">Business systems consultancy</div></div>
-</a>
-<nav class="nav-links" aria-label="Primary"><a href="#problems">Problems</a><a href="#approach">Approach</a><a href="#solutions">Solutions</a><a href="#example">Example</a><a href="#why">Why AutFlow</a></nav>
-<a class="btn btn-primary nav-cta" href="mailto:auflow.studio@gmail.com?subject=Business%20problem%20enquiry">Start a conversation</a>
-<button class="menu-btn" id="menuBtn" aria-label="Toggle menu" aria-expanded="false">☰</button>
+<a class="brand" href="#">
+<div class="brand-mark"><span>A</span></div>
+<div>
+<div class="brand-name">AutFlow <span>Studio</span></div>
+<div class="brand-subtitle">BUSINESS SYSTEMS CONSULTANCY</div>
 </div>
-<div class="mobile-menu" id="mobileMenu"><a href="#problems">Problems</a><a href="#approach">Approach</a><a href="#solutions">Solutions</a><a href="#example">Example</a><a href="#why">Why AutFlow</a><a href="mailto:auflow.studio@gmail.com?subject=Business%20problem%20enquiry">Start a conversation</a></div>
+</a>
+<nav class="nav-links"><a href="#problem">The Problem</a><a href="#how-we-work">Approach</a><a href="#solutions">Engagement</a></nav>
+<a class="nav-button magnetic" href="https://www.linkedin.com/in/abderrahmenhud/" rel="noopener noreferrer" target="_blank">Discuss Your Business Problem</a>
+<button class="mobile-menu-button" id="mobileMenuButton" aria-label="Toggle menu">☰</button>
+</div>
+<div class="mobile-menu" id="mobileMenu"><a href="#problem">The Problem</a><a href="#how-we-work">Approach</a><a href="#solutions">Engagement</a></div>
 </header>
 
-<main id="main">
-<section class="hero" id="top">
+<section class="hero">
+<div class="hero-orbit"><div class="orbit-dot"></div></div>
 <div class="container">
-<h1 class="hero-title"><span class="line"><span class="line-inner">Technology chosen</span></span><span class="line"><span class="line-inner">for the problem,</span></span><span class="line"><span class="line-inner dim">not the other way around.</span></span></h1>
-<p class="hero-desc">AutFlow Studio looks closely at how a business actually operates, identifies the problem that is costing it time, money or visibility, and then designs and builds the technical system that fixes it.</p>
-<div class="hero-actions">
-<a class="btn btn-primary" href="mailto:auflow.studio@gmail.com?subject=Business%20problem%20enquiry">Discuss a business problem</a>
-<a class="btn btn-ghost" href="#approach">See how the work is done</a>
+<div class="hero-content">
+<div class="status-pill hero-animate"><span class="status-dot"></span>PROBLEM-FIRST SYSTEMS FOR BUSINESSES</div>
+<h1 class="hero-title"><span class="line"><span class="line-inner">Technology Chosen</span></span><span class="line"><span class="line-inner muted">For the Problem.</span></span></h1>
+<p class="hero-description hero-animate">Not the other way around. AutFlow Studio investigates how your business operates, identifies the problem that is costing you time, money or visibility, and designs and builds the technical system that solves it.</p>
+<div class="hero-actions hero-animate"><a class="button button-primary magnetic" href="https://www.linkedin.com/in/abderrahmenhud/" rel="noopener noreferrer" target="_blank">Start a Conversation <span>↗</span></a><a class="button button-secondary magnetic" href="#how-we-work">See the Approach</a></div>
 </div>
-<p class="hero-note">Business systems consulting and implementation for companies in any industry. The solution is decided by the problem, not by a fixed package.</p>
-</div>
-</section>
-
-<section class="s" id="problems">
-<div class="container">
-<div class="s-label">The problems</div>
-<h2>Different businesses break in different places. <span class="dim">The cause is often in how work moves.</span></h2>
-<p class="lead">These are examples of what typically sits behind an operational problem. Not every business has all of them, and the first job is to find out which ones are real in yours.</p>
-<div class="grid g3">
-<article class="card rv"><h3>Repetitive manual work</h3><p>Skilled people spend hours copying, checking and re-entering information that a system could carry.</p></article>
-<article class="card rv"><h3>Disconnected systems</h3><p>Data lives in separate tools, so teams reconcile it by hand and trust none of it fully.</p></article>
-<article class="card rv"><h3>Information that gets stuck</h3><p>Requests, approvals or customer messages wait for someone to notice them.</p></article>
-<article class="card rv"><h3>Operational bottlenecks</h3><p>One step, person or spreadsheet slows everything downstream, and growth makes it worse.</p></article>
-<article class="card rv"><h3>Poor visibility</h3><p>Management cannot see what is happening in a process without asking around.</p></article>
-<article class="card rv"><h3>Processes that rely on memory</h3><p>Important steps happen only when someone remembers, so results vary from week to week.</p></article>
+<div class="dashboard-wrapper">
+<div class="dashboard-glow"></div>
+<div class="dashboard"><div class="browser-bar"><div class="browser-dots"><span></span><span></span><span></span></div><div class="browser-status"><i></i> AUTFLOW STUDIO / PROBLEM-FIRST APPROACH</div><div class="browser-label">UNDERSTAND / DESIGN / BUILD</div></div><div class="dashboard-body"><aside class="sidebar"><div class="sidebar-title">The Engagement</div><div class="sidebar-item active"><span class="sidebar-icon"></span>Business Understood</div><div class="sidebar-item"><span class="sidebar-icon"></span>Problem Identified</div><div class="sidebar-item"><span class="sidebar-icon"></span>Impact Assessed</div><div class="sidebar-item"><span class="sidebar-icon"></span>Solution Designed</div><div class="sidebar-item"><span class="sidebar-icon"></span>System Built &amp; Tested</div><div class="sidebar-separator"></div><div class="sidebar-title">Support</div><div class="sidebar-item"><span class="sidebar-icon"></span>Implemented &amp; Handed Over</div><div class="sidebar-item"><span class="sidebar-icon"></span>Optional Ongoing Support</div></aside><div class="dashboard-main"><div class="dashboard-header"><div><div class="dashboard-eyebrow">FOR BUSINESSES IN ANY INDUSTRY</div><div class="dashboard-heading">A solution shaped by the problem, not by a template.</div></div><div class="dashboard-filter">ILLUSTRATIVE EXAMPLE</div></div><div class="stats"><div class="stat"><div class="stat-label">01 / UNDERSTAND</div><div class="stat-value" style="white-space:normal;font-size:13px;line-height:1.35">How the business runs</div><div class="stat-change">Operations, people, tools</div></div><div class="stat"><div class="stat-label">02 / DIAGNOSE</div><div class="stat-value" style="white-space:normal;font-size:13px;line-height:1.35">The problem that matters</div><div class="stat-change">And what it costs</div></div><div class="stat"><div class="stat-label">03 / DESIGN</div><div class="stat-value" style="white-space:normal;font-size:13px;line-height:1.35">The right solution</div><div class="stat-change">Chosen from the requirements</div></div><div class="stat"><div class="stat-label">04 / BUILD</div><div class="stat-value" style="white-space:normal;font-size:13px;line-height:1.35">Tested and implemented</div><div class="stat-change">Handed over properly</div></div></div><div class="dashboard-grid"><div class="panel"><div class="panel-title">HOW A PROBLEM IS APPROACHED</div><div class="panel-subtitle">From first conversation to working system</div><div class="project-list"><div class="project"><div class="project-number">01</div><div class="project-info"><div class="project-name">The business and its operations are studied</div><div class="project-status">UNDERSTAND</div></div></div><div class="project"><div class="project-number">02</div><div class="project-info"><div class="project-name">The bottleneck and its impact are defined</div><div class="project-status">DIAGNOSE</div></div></div><div class="project"><div class="project-number">03</div><div class="project-info"><div class="project-name">A fitted solution is designed, built and tested</div><div class="project-status">BUILD</div></div></div></div></div><div class="panel"><div class="panel-title">TWO WAYS TO ENGAGE</div><div class="panel-subtitle">Scope agreed after the problem is understood</div><div class="project-list"><div class="project"><div class="project-number">01</div><div class="project-info"><div class="project-name">Project Engagement</div><div class="project-status">YOUR TEAM RUNS IT</div></div><div class="project-price">Scoped</div></div><div class="project"><div class="project-number">02</div><div class="project-info"><div class="project-name">Project + Ongoing Support</div><div class="project-status">SUPPORTED AFTER LAUNCH</div></div><div class="project-price">Scoped</div></div></div></div></div></div></div></div></div>
 </div>
 </div>
 </section>
 
-<section class="s" id="approach">
-<div class="container">
-<div class="s-label">Approach</div>
-<h2>It starts with understanding the business, <span class="dim">not with choosing a tool.</span></h2>
-<ol class="steps">
-<li class="rv"><h3>Understand the business</h3><p>How the company makes money, how work flows through it, and which tools and people are involved.</p></li>
-<li class="rv"><h3>Find the real problem</h3><p>Identify the bottleneck, inefficiency or missed opportunity that actually matters, not the one that is easiest to automate.</p></li>
-<li class="rv"><h3>Measure the impact</h3><p>Establish what the problem costs in time, revenue, errors or risk, so the solution can be judged against something.</p></li>
-<li class="rv"><h3>Choose the right solution</h3><p>Decide what to build based on requirements and existing systems. Sometimes that means a smaller fix than expected.</p></li>
-<li class="rv"><h3>Design and build</h3><p>Develop the system around how your team really works, using the technology the problem calls for.</p></li>
-<li class="rv"><h3>Test and implement</h3><p>Check the system against real scenarios before it goes live, then put it into operation.</p></li>
-<li class="rv"><h3>Hand over and support</h3><p>Documentation and training so your team can run it, with support arranged to match the scope of the work.</p></li>
-</ol>
+<section class="section-border" id="problem">
+<div class="container section-padding">
+<div class="center-heading reveal-scale">
+<div class="eyebrow"><span class="eyebrow-line"></span> WHERE BUSINESSES LOSE TIME <span class="eyebrow-line"></span></div>
+<h2>Every Business Breaks Somewhere Different. <span class="muted">The Cause Is Often How Work Moves.</span></h2>
+<p class="section-description centered">Operational problems rarely announce themselves. They show up as delays, rework, missed handoffs and decisions made without the full picture. These are common examples. Not every business has all of them, and the first task is finding out which ones are real in yours.</p>
 </div>
-</section>
-
-<section class="s" id="solutions">
-<div class="container">
-<div class="s-label">Solutions</div>
-<h2>Methods, not a menu. <span class="dim">Each one is used only when the problem calls for it.</span></h2>
-<p class="lead">Many engagements combine several of these. None of them is offered as a standalone product.</p>
-<div class="grid g3">
-<article class="card rv"><h3>Workflow and process automation</h3><p>Removes manual handoffs so routine work moves on its own and does not depend on reminders.</p></article>
-<article class="card rv"><h3>Systems and API integration</h3><p>Connects the tools you already use so information is entered once and appears where it is needed.</p></article>
-<article class="card rv"><h3>Custom software</h3><p>Purpose-built applications for processes that off-the-shelf products do not fit.</p></article>
-<article class="card rv"><h3>Internal business tools</h3><p>Simple, focused tools that replace spreadsheets and email chains for a specific team.</p></article>
-<article class="card rv"><h3>Data and reporting systems</h3><p>Reliable figures in one place, so decisions rest on current information rather than assembled reports.</p></article>
-<article class="card rv"><h3>Applied AI</h3><p>Used for a specific step where it demonstrably helps, such as classifying, extracting or drafting, not as a goal in itself.</p></article>
+<div class="feature-grid reveal-scale">
+<article class="feature-card"><div class="feature-icon">01</div><div class="feature-title">MANUAL WORK THAT DOESN'T SCALE</div><div class="feature-description">Skilled people spend hours copying, checking and re-entering information. As the business grows, the effort grows with it.</div></article>
+<article class="feature-card"><div class="feature-icon">02</div><div class="feature-title">DISCONNECTED SYSTEMS</div><div class="feature-description">Data lives in separate tools, so teams reconcile it by hand and never fully trust the numbers or the process.</div></article>
+<article class="feature-card"><div class="feature-icon">03</div><div class="feature-title">BOTTLENECKS AND POOR VISIBILITY</div><div class="feature-description">Information gets stuck in inboxes, spreadsheets and individuals, and management cannot see what is happening without asking around.</div></article>
 </div>
 </div>
 </section>
 
-<section class="s" id="example">
-<div class="container">
-<div class="s-label">Example</div>
-<h2>What a problem-first engagement looks like.</h2>
-<p class="lead">This is a worked example of the type of problem, not a completed client project. Verified case studies will be added here as they are published with permission.</p>
-<article class="example rv">
-<span class="tag">Illustrative scenario</span>
-<h3>A business receives customer enquiries but replies late and follows up inconsistently.</h3>
-<div class="example-cols">
-<div><h4>The problem</h4><p>Enquiries arrive by phone, email and forms, and are tracked in different places. Replies depend on who is free, and follow-up depends on someone remembering.</p></div>
-<div><h4>What gets investigated</h4><p>Where enquiries come from, how long replies take, how many go unanswered, and how that affects bookings.</p></div>
-<div><h4>What might be built</h4><p>A single place for every enquiry, prompt first replies, scheduled follow-up and a clear view of each prospect. The exact design depends on the business and the tools it already uses.</p></div>
+<section class="section-border" id="how-we-work">
+<div class="container section-padding">
+<div class="center-heading reveal-scale">
+<div class="eyebrow"><span class="eyebrow-line"></span> THE APPROACH <span class="eyebrow-line"></span></div>
+<h2>Four Stages. <span class="muted">Technology Comes Last.</span></h2>
 </div>
-<small>Scope, timeline and cost for any engagement are set after the problem is understood. Results depend on the business and cannot be guaranteed.</small>
+<div class="steps-grid reveal-scale process-compact">
+<article class="feature-card"><div class="feature-icon">01</div><div class="feature-title">UNDERSTAND THE BUSINESS</div><div class="feature-description">How the company operates, where work flows, and which people and tools are involved, before any solution is considered.</div></article>
+<article class="feature-card"><div class="feature-icon">02</div><div class="feature-title">IDENTIFY THE PROBLEM AND ITS IMPACT</div><div class="feature-description">Find the bottleneck or inefficiency that actually matters, and understand what it costs the business operationally and commercially.</div></article>
+<article class="feature-card"><div class="feature-icon">03</div><div class="feature-title">DETERMINE THE RIGHT SOLUTION</div><div class="feature-description">Depending on the problem: workflow automation, systems integration, custom software, internal tools, data and reporting systems, applied AI, or a combination.</div></article>
+<article class="feature-card"><div class="feature-icon">04</div><div class="feature-title">DESIGN, BUILD, TEST, IMPLEMENT</div><div class="feature-description">The system is built around your requirements and existing tools, tested before launch, and implemented with a proper handover.</div></article>
+</div>
+<p class="section-note">These are methods, not a menu of services. Each is used only when the problem calls for it. Results depend on the business and the problem, and cannot be guaranteed.</p>
+</div>
+</section>
+
+<section class="section-border" id="solutions">
+<div class="container section-padding">
+<div class="center-heading reveal-scale">
+<div class="eyebrow"><span class="eyebrow-line"></span> TWO WAYS TO ENGAGE <span class="eyebrow-line"></span></div>
+<h2>Scoped to Your Problem. <span class="muted">Not to a Package.</span></h2>
+<p class="section-description centered">No two businesses have the same problem, so no two engagements have the same scope. Scope, timeline and cost are agreed after the problem is understood. The only choice at the start is whether your team runs the system or has ongoing support.</p>
+</div>
+<div class="pricing-grid reveal-scale">
+<article class="pricing-card">
+<div class="pricing-label">OPTION 01</div>
+<div class="pricing-name">Project Engagement</div>
+<div class="pricing-price"><span class="pricing-amount">Scoped</span><span class="pricing-cadence">— Defined after discovery</span></div>
+<p class="pricing-desc">A complete, tested solution to a specific business problem, handed over so your team can run it on its own.</p>
+<div class="check-list">
+<div class="check-item"><span class="check">✓</span>Your business and operations understood first</div>
+<div class="check-item"><span class="check">✓</span>The problem and its impact clearly defined</div>
+<div class="check-item"><span class="check">✓</span>A solution designed around your requirements and existing tools</div>
+<div class="check-item"><span class="check">✓</span>The system built and tested before launch</div>
+<div class="check-item"><span class="check">✓</span>Implementation into your day-to-day operations</div>
+<div class="check-item"><span class="check">✓</span>Handover and basic training for you and your team</div>
+</div>
+<p class="pricing-sub" style="margin-bottom:22px">After delivery your team operates and maintains the system unless ongoing support is agreed.</p>
+<a class="button button-secondary magnetic" href="https://www.linkedin.com/in/abderrahmenhud/" rel="noopener noreferrer" target="_blank">Discuss a Project <span>↗</span></a>
+</article>
+<article class="pricing-card featured">
+<div class="pricing-badge">Build + Support</div>
+<div class="pricing-label">OPTION 02</div>
+<div class="pricing-name">Project + Ongoing Support</div>
+<div class="pricing-price"><span class="pricing-amount">Scoped</span><span class="pricing-plus">+ agreed support</span></div>
+<p class="pricing-desc">The same engagement, plus ongoing support arranged after delivery so the system keeps working as your business changes.</p>
+<div class="check-list">
+<div class="check-item"><span class="check">✓</span>Everything in the Project Engagement</div>
+<div class="check-item"><span class="check">✓</span>Monitoring and maintenance within the agreed scope</div>
+<div class="check-item"><span class="check">✓</span>Operational issues resolved within the agreed scope</div>
+<div class="check-item"><span class="check">✓</span>Improvements as your needs evolve</div>
+<div class="check-item"><span class="check">✓</span>Reviews and reporting where agreed</div>
+</div>
+<p class="pricing-sub" style="margin-bottom:22px">Support terms are defined per project, once the system and its requirements are known.</p>
+<a class="button button-primary magnetic" href="https://www.linkedin.com/in/abderrahmenhud/" rel="noopener noreferrer" target="_blank">Discuss Ongoing Support <span>↗</span></a>
 </article>
 </div>
-</section>
-
-<section class="s" id="why">
-<div class="container">
-<div class="s-label">Why AutFlow Studio</div>
-<h2>A clear process and plain communication.</h2>
-<div class="grid g2">
-<article class="card rv"><h3>Problem first</h3><p>No solution is proposed until the problem and its impact are understood and agreed.</p></article>
-<article class="card rv"><h3>Tailored, not templated</h3><p>The system is designed around your operations and existing tools, not fitted into a standard package.</p></article>
-<article class="card rv"><h3>Technology follows requirements</h3><p>Automation, integration, software or AI is selected because it suits the problem. If software is not the answer, you will be told.</p></article>
-<article class="card rv"><h3>Tested and handed over properly</h3><p>Systems are checked before launch and delivered with documentation, so your team is not left guessing.</p></article>
-</div>
+<p class="section-note">Third-party software subscriptions and usage charges, where applicable, are paid to the providers and are separate from the engagement.</p>
 </div>
 </section>
 
-<section class="s cta" id="contact">
+<section class="final-cta section-border" id="get-started">
 <div class="container">
-<div class="s-label">Contact</div>
-<h2>Have an operational problem worth looking at?</h2>
-<p class="lead">Describe it in a few sentences: what the business does, where the process breaks, and what it is costing. You will get a considered reply by email.</p>
-<div class="hero-actions"><a class="btn btn-primary" href="mailto:auflow.studio@gmail.com?subject=Business%20problem%20enquiry">Email AutFlow Studio</a><a class="btn btn-ghost" href="#approach">Review the approach</a></div>
-<span class="mail">Or write directly to <a href="mailto:auflow.studio@gmail.com">auflow.studio@gmail.com</a></span>
+<div class="reveal-scale">
+<div class="final-icon">↗</div>
+<h2>Every Operational Problem Has a Cause. <span class="muted">Start by Describing Yours.</span></h2>
+<p>If something in your business is slower, more manual or less visible than it should be, send a message on LinkedIn. The conversation starts with understanding the problem and whether a technical solution is the right answer.</p>
+<div class="final-actions"><div class="hero-actions"><a class="button button-primary magnetic" href="https://www.linkedin.com/in/abderrahmenhud/" rel="noopener noreferrer" target="_blank">Start a Conversation on LinkedIn <span>↗</span></a></div><span class="final-handle">OR EMAIL <a href="mailto:auflow.studio@gmail.com">auflow.studio@gmail.com</a></span></div>
+</div>
 </div>
 </section>
-</main>
 
 <footer>
-<div class="container foot">
-<span>© <span id="year"></span> AutFlow Studio · Business systems consultancy</span>
-<a href="mailto:auflow.studio@gmail.com">auflow.studio@gmail.com</a>
+<div class="container">
+<div class="footer-inner">
+<div class="footer-brand">
+<div class="footer-mark">A</div>
+<div>
+<div class="footer-name">AutFlow Studio</div>
+<div class="footer-tagline">Tailored technical systems for business problems.</div>
+</div>
+</div>
+</div>
+<div class="footer-bottom">
+<span>© <span id="year"></span> AutFlow Studio</span>
+<span>The dashboard shown illustrates the approach. It is not customer results.</span>
+</div>
 </div>
 </footer>
 
 <script>
-(function(){
-var menuBtn=document.getElementById("menuBtn"),menu=document.getElementById("mobileMenu"),nav=document.querySelector(".navbar");
-document.getElementById("year").textContent=new Date().getFullYear();
-function closeMenu(){menu.classList.remove("active");document.body.classList.remove("menu-open");menuBtn.textContent="☰";menuBtn.setAttribute("aria-expanded","false")}
-menuBtn.addEventListener("click",function(){var open=menu.classList.toggle("active");document.body.classList.toggle("menu-open",open);menuBtn.textContent=open?"×":"☰";menuBtn.setAttribute("aria-expanded",open)});
-menu.querySelectorAll("a").forEach(function(a){a.addEventListener("click",closeMenu)});
-function onScroll(){nav.classList.toggle("scrolled",window.scrollY>60)}
-window.addEventListener("scroll",onScroll,{passive:true});onScroll();
+gsap.registerPlugin(ScrollTrigger);
 
-window.addEventListener("load",function(){
- var reduce=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
- var lenis=null;
- if(window.Lenis&&!reduce){
-  lenis=new Lenis({duration:1.1,smoothWheel:true});
-  if(window.gsap&&window.ScrollTrigger){gsap.registerPlugin(ScrollTrigger);lenis.on("scroll",ScrollTrigger.update);gsap.ticker.add(function(t){lenis.raf(t*1000)});gsap.ticker.lagSmoothing(0)}
-  else{(function r(t){lenis.raf(t);requestAnimationFrame(r)})(0)}
- }
- document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener("click",function(e){
-  var id=a.getAttribute("href");if(id==="#")return;var t=document.querySelector(id);if(!t)return;e.preventDefault();
-  if(lenis){lenis.scrollTo(t,{offset:-70,duration:1.2})}else{t.scrollIntoView({behavior:reduce?"auto":"smooth"})}
- })});
- if(!window.gsap||!window.ScrollTrigger||reduce)return;
- /* one orchestrated moment: hero headline + supporting copy */
- gsap.timeline({defaults:{ease:"power4.out"}})
-  .from(".hero-title .line-inner",{yPercent:110,duration:1.1,stagger:.1})
-  .from(".hero-desc,.hero-actions,.hero-note",{y:20,opacity:0,duration:.8,stagger:.1},"-=.6");
- /* quiet reveal for content blocks */
- ScrollTrigger.batch(".rv",{start:"top 88%",once:true,onEnter:function(b){gsap.from(b,{y:24,opacity:0,duration:.8,stagger:.08,ease:"power3.out"})}});
+/* LENIS */
+const lenis = new Lenis({ duration: 1.15, smoothWheel: true, wheelMultiplier: .85, touchMultiplier: 1.1 });
+function raf(time) { lenis.raf(time); requestAnimationFrame(raf); }
+requestAnimationFrame(raf);
+lenis.on("scroll", ScrollTrigger.update);
+gsap.ticker.add((time) => { lenis.raf(time * 1000); });
+gsap.ticker.lagSmoothing(0);
+
+/* NAVBAR */
+const navbar = document.querySelector(".navbar");
+ScrollTrigger.create({
+  start: "top -60",
+  onEnter: () => { navbar.classList.add("scrolled"); },
+  onLeaveBack: () => { navbar.classList.remove("scrolled"); }
 });
-})();
+
+/* HERO INTRO */
+const heroTimeline = gsap.timeline({ defaults: { ease: "power4.out" } });
+heroTimeline
+  .from(".hero-title .line-inner", { yPercent: 110, duration: 1.15, stagger: .09 })
+  .from(".hero-animate", { y: 25, opacity: 0, duration: .8, stagger: .1 }, "-=.65")
+  .from(".dashboard-wrapper", { y: 90, opacity: 0, scale: .94, duration: 1.4 }, "-=.45");
+
+/* HERO ORBIT */
+gsap.to(".hero-orbit", { rotation: 360, duration: 80, repeat: -1, ease: "none" });
+
+/* HERO PARALLAX */
+gsap.to(".hero-content", { y: -120, opacity: .35, ease: "none", scrollTrigger: { trigger: ".hero", start: "top top", end: "bottom top", scrub: true } });
+
+/* DASHBOARD SCROLL */
+gsap.to(".dashboard", { y: 110, rotateX: 0, scale: .93, opacity: .45, ease: "none", scrollTrigger: { trigger: ".dashboard-wrapper", start: "top 65%", end: "bottom 20%", scrub: 1.2 } });
+gsap.to(".dashboard-glow", { scale: 1.35, opacity: .8, ease: "none", scrollTrigger: { trigger: ".dashboard-wrapper", start: "top bottom", end: "bottom top", scrub: true } });
+
+/* BACKGROUND GLOWS */
+gsap.to(".glow-1", { y: 500, scale: 1.5, ease: "none", scrollTrigger: { trigger: "body", start: "top top", end: "bottom bottom", scrub: 2 } });
+gsap.to(".glow-2", { y: -300, x: 150, ease: "none", scrollTrigger: { trigger: "body", start: "top top", end: "bottom bottom", scrub: 2 } });
+gsap.to(".glow-3", { y: -400, x: -150, ease: "none", scrollTrigger: { trigger: "body", start: "top top", end: "bottom bottom", scrub: 2 } });
+
+/* SECTION HEADINGS */
+gsap.utils.toArray(".reveal-left").forEach(element => {
+  gsap.from(element, { x: -70, opacity: 0, duration: 1.1, ease: "power4.out", scrollTrigger: { trigger: element, start: "top 82%", once: true } });
+});
+gsap.utils.toArray(".reveal-right").forEach(element => {
+  gsap.from(element, { x: 70, opacity: 0, duration: 1.1, ease: "power4.out", scrollTrigger: { trigger: element, start: "top 82%", once: true } });
+});
+
+/* MAGNETIC BUTTONS */
+document.querySelectorAll(".magnetic").forEach(button => {
+  button.addEventListener("mousemove", event => {
+    if (window.innerWidth < 900) { return; }
+    const rect = button.getBoundingClientRect();
+    const x = event.clientX - rect.left;
+    const y = event.clientY - rect.top;
+    gsap.to(button, { x: (x - rect.width / 2) * .13, y: (y - rect.height / 2) * .13, duration: .35, ease: "power3.out" });
+  });
+  button.addEventListener("mouseleave", () => {
+    gsap.to(button, { x: 0, y: 0, duration: .7, ease: "elastic.out(1,.4)" });
+  });
+});
+
+/* CUSTOM CURSOR */
+const cursor = document.querySelector(".cursor");
+const cursorRing = document.querySelector(".cursor-ring");
+let mouseX = 0, mouseY = 0, ringX = 0, ringY = 0;
+window.addEventListener("mousemove", event => {
+  mouseX = event.clientX;
+  mouseY = event.clientY;
+  gsap.to(cursor, { x: mouseX, y: mouseY, duration: .08, overwrite: true });
+});
+gsap.ticker.add(() => {
+  ringX += (mouseX - ringX) * .12;
+  ringY += (mouseY - ringY) * .12;
+  cursorRing.style.left = ringX + "px";
+  cursorRing.style.top = ringY + "px";
+});
+
+/* CURSOR HOVER */
+document.querySelectorAll("a, button, .feature-card, .pricing-card").forEach(element => {
+  element.addEventListener("mouseenter", () => {
+    gsap.to(cursorRing, { scale: 1.6, borderColor: "rgba(255,255,255,.7)", duration: .25 });
+  });
+  element.addEventListener("mouseleave", () => {
+    gsap.to(cursorRing, { scale: 1, borderColor: "rgba(255,255,255,.4)", duration: .25 });
+  });
+});
+
+/* MOBILE MENU */
+const menuButton = document.getElementById("mobileMenuButton");
+const mobileMenu = document.getElementById("mobileMenu");
+menuButton?.addEventListener("click", () => {
+  mobileMenu.classList.toggle("active");
+  document.body.classList.toggle("menu-open");
+  menuButton.textContent = mobileMenu.classList.contains("active") ? "×" : "☰";
+});
+document.querySelectorAll(".mobile-menu a").forEach(link => {
+  link.addEventListener("click", () => {
+    mobileMenu.classList.remove("active");
+    document.body.classList.remove("menu-open");
+    menuButton.textContent = "☰";
+  });
+});
+
+/* SMOOTH ANCHOR SCROLL */
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+  anchor.addEventListener("click", event => {
+    const targetId = anchor.getAttribute("href");
+    if (!targetId || targetId === "#") { return; }
+    const target = document.querySelector(targetId);
+    if (!target) { return; }
+    event.preventDefault();
+    lenis.scrollTo(target, { offset: -80, duration: 1.3 });
+  });
+});
+
+/* YEAR */
+document.getElementById("year").textContent = new Date().getFullYear();
+
+/* REFRESH SCROLLTRIGGER */
+window.addEventListener("load", () => { ScrollTrigger.refresh(); });
 </script>
 </body>
 </html>
